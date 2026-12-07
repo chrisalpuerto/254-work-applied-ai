@@ -8,4 +8,6 @@ hw3/venv_hw3
 .env
 hw3/.env
 hw2/.DS_Store
-hw5/vision_cpsc254/datasets/animals.zip
+hw5/vision_cpsc254/datasets
+/.venv
+/.pytest_cache
