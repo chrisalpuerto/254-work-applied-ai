@@ -1,0 +1,235 @@
+Using device: mps
+Weights: ResNet50_Weights.IMAGENET1K_V2  |  preprocessing: ImageClassification(
+    crop_size=[224]
+    resize_size=[232]
+    mean=[0.485, 0.456, 0.406]
+    std=[0.229, 0.224, 0.225]
+    interpolation=InterpolationMode.BILINEAR
+)
+================================================================================
+Model: resnet50  (torchvision ResNet, ImageNet-1k pretrained weights)
+Top-level modules: ['Conv2d', 'BatchNorm2d', 'ReLU', 'MaxPool2d', 'Sequential', 'Sequential', 'Sequential', 'Sequential', 'AdaptiveAvgPool2d', 'Linear']
+Depth (conv layers on the main path + fc): 50
+All Conv2d layers: 53 (49 main path + 4 1x1 projection shortcuts)
+BatchNorm2d layers: 53   Linear layers: 1
+Layers with parameters (conv+bn+fc): 107
+Stem: conv1 7x7, 64 filters, stride 2 -> BN -> ReLU -> maxpool 3x3, stride 2
+  layer1: 3 x Bottleneck  kernels=['1x1', '3x3', '1x1']  filters=[64, 64, 256]  out=256  stride=1
+  layer2: 4 x Bottleneck  kernels=['1x1', '3x3', '1x1']  filters=[128, 128, 512]  out=512  stride=2
+  layer3: 6 x Bottleneck  kernels=['1x1', '3x3', '1x1']  filters=[256, 256, 1024]  out=1024  stride=2
+  layer4: 3 x Bottleneck  kernels=['1x1', '3x3', '1x1']  filters=[512, 512, 2048]  out=2048  stride=2
+Head: AdaptiveAvgPool2d (global average pooling) -> fc 2048 -> 1000
+Total parameters: 25,557,032
+Trainable parameters: 25,557,032
+Components beyond a plain CNN:
+  - residual (skip) connections: each block outputs F(x) + x, so gradients flow through the identity path
+  - bottleneck blocks (1x1 reduce -> 3x3 -> 1x1 expand x4) in ResNet-50/101/152
+  - 1x1 projection shortcuts (downsample) when the shape changes between stages
+  - batch normalization after every convolution
+  - downsampling with stride-2 convolutions instead of pooling inside the stages
+  - global average pooling instead of large fully connected layers
+ImageNet label count available: 1000
+================================================================================
+================================================================================
+Folder -> ImageNet label mapping (naive); showing up to 4 labels per folder:
+  antelope       :   1 indices -> ['ant']
+  badger         :   1 indices -> ['badger']
+  bat            :   5 indices -> ['wombat', 'albatross', 'bathing cap', 'bath towel'] ...
+  bear           :   6 indices -> ['brown bear', 'American black bear', 'ice bear', 'sloth bear'] ...
+  bee            :   1 indices -> ['bee']
+  beetle         :   7 indices -> ['tiger beetle', 'ground beetle', 'long-horned beetle', 'leaf beetle'] ...
+  bison          :   1 indices -> ['bison']
+  boar           :   5 indices -> ['wild boar', 'computer keyboard', 'mortarboard', 'scoreboard'] ...
+  butterfly      :   3 indices -> ['fly', 'cabbage butterfly', 'sulphur butterfly']
+  cat            :   8 indices -> ['oystercatcher', 'tiger cat', 'Persian cat', 'Siamese cat'] ...
+  caterpillar    :   0 indices -> []
+  chimpanzee     :   1 indices -> ['chimpanzee']
+  cockroach      :   1 indices -> ['cockroach']
+  cow            :   2 indices -> ['cowboy boot', 'cowboy hat']
+  coyote         :   1 indices -> ['coyote']
+  crab           :   5 indices -> ['Dungeness crab', 'rock crab', 'fiddler crab', 'king crab'] ...
+  crow           :   1 indices -> ['microwave']
+  deer           :   1 indices -> ['Scottish deerhound']
+  dog            :  10 indices -> ['Maltese dog', 'Old English sheepdog', 'Shetland sheepdog', 'Greater Swiss Mountain dog'] ...
+  dolphin        :   0 indices -> []
+  donkey         :   0 indices -> []
+  dragonfly      :   1 indices -> ['dragonfly']
+  duck           :   1 indices -> ['dock']
+  eagle          :   2 indices -> ['bald eagle', 'beagle']
+  elephant       :   3 indices -> ['ant', 'Indian elephant', 'African elephant']
+  flamingo       :   1 indices -> ['flamingo']
+  fly            :   1 indices -> ['fly']
+  fox            :   8 indices -> ['English foxhound', 'wire-haired fox terrier', 'red fox', 'kit fox'] ...
+  goat           :   1 indices -> ['go-kart']
+  goldfish       :   1 indices -> ['goldfish']
+  goose          :   1 indices -> ['goose']
+  gorilla        :   1 indices -> ['gorilla']
+  grasshopper    :   1 indices -> ['grasshopper']
+  hamster        :   1 indices -> ['hamster']
+  hare           :   1 indices -> ['hare']
+  hedgehog       :   1 indices -> ['hog']
+  hippopotamus   :   1 indices -> ['hippopotamus']
+  hornbill       :   1 indices -> ['hornbill']
+  horse          :   1 indices -> ['horse cart']
+  hummingbird    :   1 indices -> ['hummingbird']
+  hyena          :   1 indices -> ['hyena']
+  jellyfish      :   1 indices -> ['jellyfish']
+  kangaroo       :   1 indices -> ['gar']
+  koala          :   1 indices -> ['koala']
+  ladybug        :   1 indices -> ['ladybug']
+  leopard        :   1 indices -> ['leopard']
+  lion           :   1 indices -> ['lion']
+  lizard         :   3 indices -> ['frilled lizard', 'alligator lizard', 'green lizard']
+  lobster        :   2 indices -> ['American lobster', 'spiny lobster']
+  mosquito       :   1 indices -> ['mosquito net']
+  moth           :   0 indices -> []
+  mouse          :   1 indices -> ['mouse']
+  octopus        :   0 indices -> []
+  okapi          :   0 indices -> []
+  orangutan      :   1 indices -> ['orangutan']
+  otter          :   1 indices -> ['otter']
+  owl            :   4 indices -> ['great grey owl', 'howler monkey', 'mixing bowl', 'soup bowl']
+  ox             :   1 indices -> ['ox']
+  oyster         :   1 indices -> ['oystercatcher']
+  panda          :   2 indices -> ['lesser panda', 'giant panda']
+  parrot         :   1 indices -> ['marmot']
+  pelecaniformes :   0 indices -> []
+  penguin        :   1 indices -> ['king penguin']
+  pig            :   2 indices -> ['guinea pig', 'piggy bank']
+  pigeon         :   1 indices -> ['guenon']
+  porcupine      :   1 indices -> ['porcupine']
+  possum         :   0 indices -> []
+  raccoon        :   1 indices -> ['accordion']
+  rat            :   4 indices -> ['triceratops', 'crate', 'pirate', 'refrigerator']
+  reindeer       :   1 indices -> ['binder']
+  rhinoceros     :   1 indices -> ['rhinoceros beetle']
+  sandpiper      :   1 indices -> ['red-backed sandpiper']
+  seahorse       :   1 indices -> ['seashore']
+  seal           :   1 indices -> ['Sealyham terrier']
+  shark          :   2 indices -> ['great white shark', 'tiger shark']
+  sheep          :   2 indices -> ['Old English sheepdog', 'Shetland sheepdog']
+  snake          :  10 indices -> ['thunder snake', 'ringneck snake', 'hognose snake', 'green snake'] ...
+  sparrow        :   1 indices -> ['barrow']
+  squid          :   1 indices -> ['suit']
+  squirrel       :   2 indices -> ['fox squirrel', 'squirrel monkey']
+  starfish       :   1 indices -> ['starfish']
+  swan           :   1 indices -> ['black swan']
+  tiger          :   1 indices -> ['tiger']
+  turkey         :   1 indices -> ['tusker']
+  turtle         :   3 indices -> ['leatherback turtle', 'mud turtle', 'box turtle']
+  whale          :   2 indices -> ['grey whale', 'killer whale']
+  wolf           :   5 indices -> ['wolf spider', 'Irish wolfhound', 'timber wolf', 'white wolf'] ...
+  wombat         :   1 indices -> ['wombat']
+  woodpecker     :   1 indices -> ['loudspeaker']
+  zebra          :   1 indices -> ['zebra']
+Folders with NO ImageNet-1k class (8): ['caterpillar', 'dolphin', 'donkey', 'moth', 'octopus', 'okapi', 'pelecaniformes', 'possum']
+================================================================================
+Found 90 classes and 5400 images.
+Beginning classification...
+Classifying:   0%|          | 0/169 [00:00<?, ?batch/s]Classifying:   1%|          | 1/169 [00:00<01:17,  2.17batch/s]Classifying:   1%|          | 2/169 [00:00<00:56,  2.97batch/s]Classifying:   2%|▏         | 3/169 [00:01<00:52,  3.16batch/s]Classifying:   2%|▏         | 4/169 [00:01<00:49,  3.37batch/s]Classifying:   3%|▎         | 5/169 [00:01<00:49,  3.30batch/s]Classifying:   4%|▎         | 6/169 [00:01<00:46,  3.51batch/s]Classifying:   4%|▍         | 7/169 [00:02<00:45,  3.59batch/s]Classifying:   5%|▍         | 8/169 [00:02<00:46,  3.45batch/s]Classifying:   5%|▌         | 9/169 [00:02<00:45,  3.49batch/s]Classifying:   6%|▌         | 10/169 [00:02<00:43,  3.65batch/s]Classifying:   7%|▋         | 11/169 [00:03<00:41,  3.77batch/s]Classifying:   7%|▋         | 12/169 [00:03<00:43,  3.60batch/s]Classifying:   8%|▊         | 13/169 [00:03<00:47,  3.28batch/s]Classifying:   8%|▊         | 14/169 [00:04<00:48,  3.17batch/s]Classifying:   9%|▉         | 15/169 [00:04<00:45,  3.37batch/s]Classifying:   9%|▉         | 16/169 [00:04<00:43,  3.50batch/s]Classifying:  10%|█         | 17/169 [00:04<00:41,  3.70batch/s]Classifying:  11%|█         | 18/169 [00:05<00:40,  3.72batch/s]Classifying:  11%|█         | 19/169 [00:05<00:40,  3.71batch/s]Classifying:  12%|█▏        | 20/169 [00:05<00:39,  3.81batch/s]Classifying:  12%|█▏        | 21/169 [00:06<00:39,  3.75batch/s]Classifying:  13%|█▎        | 22/169 [00:06<00:40,  3.65batch/s]Classifying:  14%|█▎        | 23/169 [00:06<00:39,  3.74batch/s]Classifying:  14%|█▍        | 24/169 [00:06<00:37,  3.92batch/s]Classifying:  15%|█▍        | 25/169 [00:07<00:38,  3.78batch/s]Classifying:  15%|█▌        | 26/169 [00:07<00:39,  3.62batch/s]Classifying:  16%|█▌        | 27/169 [00:07<00:38,  3.69batch/s]Classifying:  17%|█▋        | 28/169 [00:07<00:37,  3.72batch/s]Classifying:  17%|█▋        | 29/169 [00:08<00:36,  3.80batch/s]Classifying:  18%|█▊        | 30/169 [00:08<00:37,  3.71batch/s]Classifying:  18%|█▊        | 31/169 [00:08<00:36,  3.77batch/s]Classifying:  19%|█▉        | 32/169 [00:08<00:34,  3.94batch/s]Classifying:  20%|█▉        | 33/169 [00:09<00:35,  3.82batch/s]Classifying:  20%|██        | 34/169 [00:09<00:36,  3.74batch/s]Classifying:  21%|██        | 35/169 [00:09<00:37,  3.62batch/s]Classifying:  21%|██▏       | 36/169 [00:10<00:37,  3.55batch/s]Classifying:  22%|██▏       | 37/169 [00:10<00:38,  3.43batch/s]Classifying:  22%|██▏       | 38/169 [00:10<00:36,  3.61batch/s]Classifying:  23%|██▎       | 39/169 [00:10<00:35,  3.65batch/s]Classifying:  24%|██▎       | 40/169 [00:11<00:35,  3.64batch/s]Classifying:  24%|██▍       | 41/169 [00:11<00:35,  3.57batch/s]Classifying:  25%|██▍       | 42/169 [00:11<00:36,  3.44batch/s]Classifying:  25%|██▌       | 43/169 [00:12<00:36,  3.46batch/s]Classifying:  26%|██▌       | 44/169 [00:12<00:36,  3.40batch/s]Classifying:  27%|██▋       | 45/169 [00:12<00:35,  3.47batch/s]Classifying:  27%|██▋       | 46/169 [00:12<00:36,  3.39batch/s]Classifying:  28%|██▊       | 47/169 [00:13<00:37,  3.29batch/s]Classifying:  28%|██▊       | 48/169 [00:13<00:35,  3.40batch/s]Classifying:  29%|██▉       | 49/169 [00:13<00:35,  3.38batch/s]Classifying:  30%|██▉       | 50/169 [00:14<00:35,  3.38batch/s]Classifying:  30%|███       | 51/169 [00:14<00:34,  3.44batch/s]Classifying:  31%|███       | 52/169 [00:14<00:33,  3.53batch/s]Classifying:  31%|███▏      | 53/169 [00:14<00:33,  3.48batch/s]Classifying:  32%|███▏      | 54/169 [00:15<00:32,  3.56batch/s]Classifying:  33%|███▎      | 55/169 [00:15<00:31,  3.65batch/s]Classifying:  33%|███▎      | 56/169 [00:15<00:29,  3.78batch/s]Classifying:  34%|███▎      | 57/169 [00:15<00:28,  3.88batch/s]Classifying:  34%|███▍      | 58/169 [00:16<00:28,  3.95batch/s]Classifying:  35%|███▍      | 59/169 [00:16<00:30,  3.64batch/s]Classifying:  36%|███▌      | 60/169 [00:16<00:30,  3.54batch/s]Classifying:  36%|███▌      | 61/169 [00:17<00:30,  3.58batch/s]Classifying:  37%|███▋      | 62/169 [00:17<00:28,  3.74batch/s]Classifying:  37%|███▋      | 63/169 [00:17<00:28,  3.77batch/s]Classifying:  38%|███▊      | 64/169 [00:17<00:28,  3.64batch/s]Classifying:  38%|███▊      | 65/169 [00:18<00:28,  3.70batch/s]Classifying:  39%|███▉      | 66/169 [00:18<00:27,  3.71batch/s]Classifying:  40%|███▉      | 67/169 [00:18<00:28,  3.52batch/s]Classifying:  40%|████      | 68/169 [00:19<00:28,  3.56batch/s]Classifying:  41%|████      | 69/169 [00:19<00:27,  3.57batch/s]Classifying:  41%|████▏     | 70/169 [00:19<00:27,  3.63batch/s]Classifying:  42%|████▏     | 71/169 [00:19<00:25,  3.79batch/s]Classifying:  43%|████▎     | 72/169 [00:20<00:25,  3.75batch/s]Classifying:  43%|████▎     | 73/169 [00:20<00:25,  3.71batch/s]Classifying:  44%|████▍     | 74/169 [00:20<00:24,  3.87batch/s]Classifying:  44%|████▍     | 75/169 [00:20<00:25,  3.71batch/s]Classifying:  45%|████▍     | 76/169 [00:21<00:35,  2.66batch/s]Classifying:  46%|████▌     | 77/169 [00:21<00:33,  2.78batch/s]Classifying:  46%|████▌     | 78/169 [00:22<00:29,  3.08batch/s]Classifying:  47%|████▋     | 79/169 [00:22<00:27,  3.29batch/s]Classifying:  47%|████▋     | 80/169 [00:22<00:26,  3.34batch/s]Classifying:  48%|████▊     | 81/169 [00:22<00:25,  3.50batch/s]Classifying:  49%|████▊     | 82/169 [00:23<00:23,  3.66batch/s]Classifying:  49%|████▉     | 83/169 [00:23<00:22,  3.75batch/s]Classifying:  50%|████▉     | 84/169 [00:23<00:23,  3.63batch/s]Classifying:  50%|█████     | 85/169 [00:23<00:22,  3.76batch/s]Classifying:  51%|█████     | 86/169 [00:24<00:22,  3.71batch/s]Classifying:  51%|█████▏    | 87/169 [00:24<00:22,  3.69batch/s]Classifying:  52%|█████▏    | 88/169 [00:24<00:22,  3.58batch/s]Classifying:  53%|█████▎    | 89/169 [00:25<00:21,  3.65batch/s]Classifying:  53%|█████▎    | 90/169 [00:25<00:21,  3.73batch/s]Classifying:  54%|█████▍    | 91/169 [00:25<00:21,  3.70batch/s]Classifying:  54%|█████▍    | 92/169 [00:25<00:21,  3.52batch/s]Classifying:  55%|█████▌    | 93/169 [00:26<00:20,  3.67batch/s]Classifying:  56%|█████▌    | 94/169 [00:26<00:21,  3.48batch/s]Classifying:  56%|█████▌    | 95/169 [00:26<00:20,  3.54batch/s]Classifying:  57%|█████▋    | 96/169 [00:27<00:20,  3.52batch/s]Classifying:  57%|█████▋    | 97/169 [00:27<00:19,  3.67batch/s]Classifying:  58%|█████▊    | 98/169 [00:27<00:19,  3.73batch/s]Classifying:  59%|█████▊    | 99/169 [00:27<00:19,  3.68batch/s]Classifying:  59%|█████▉    | 100/169 [00:28<00:19,  3.63batch/s]Classifying:  60%|█████▉    | 101/169 [00:28<00:18,  3.75batch/s]Classifying:  60%|██████    | 102/169 [00:28<00:19,  3.45batch/s]Classifying:  61%|██████    | 103/169 [00:28<00:18,  3.54batch/s]Classifying:  62%|██████▏   | 104/169 [00:29<00:18,  3.61batch/s]Classifying:  62%|██████▏   | 105/169 [00:29<00:17,  3.60batch/s]Classifying:  63%|██████▎   | 106/169 [00:29<00:17,  3.56batch/s]Classifying:  63%|██████▎   | 107/169 [00:30<00:17,  3.45batch/s]Classifying:  64%|██████▍   | 108/169 [00:30<00:16,  3.62batch/s]Classifying:  64%|██████▍   | 109/169 [00:30<00:16,  3.64batch/s]Classifying:  65%|██████▌   | 110/169 [00:30<00:17,  3.45batch/s]Classifying:  66%|██████▌   | 111/169 [00:31<00:16,  3.59batch/s]Classifying:  66%|██████▋   | 112/169 [00:31<00:15,  3.74batch/s]Classifying:  67%|██████▋   | 113/169 [00:31<00:15,  3.54batch/s]Classifying:  67%|██████▋   | 114/169 [00:31<00:15,  3.65batch/s]Classifying:  68%|██████▊   | 115/169 [00:32<00:14,  3.72batch/s]Classifying:  69%|██████▊   | 116/169 [00:32<00:14,  3.77batch/s]Classifying:  69%|██████▉   | 117/169 [00:32<00:14,  3.59batch/s]Classifying:  70%|██████▉   | 118/169 [00:33<00:14,  3.46batch/s]Classifying:  70%|███████   | 119/169 [00:33<00:14,  3.56batch/s]Classifying:  71%|███████   | 120/169 [00:33<00:14,  3.49batch/s]Classifying:  72%|███████▏  | 121/169 [00:33<00:13,  3.46batch/s]Classifying:  72%|███████▏  | 122/169 [00:34<00:13,  3.49batch/s]Classifying:  73%|███████▎  | 123/169 [00:34<00:13,  3.37batch/s]Classifying:  73%|███████▎  | 124/169 [00:34<00:13,  3.38batch/s]Classifying:  74%|███████▍  | 125/169 [00:35<00:12,  3.59batch/s]Classifying:  75%|███████▍  | 126/169 [00:35<00:11,  3.64batch/s]Classifying:  75%|███████▌  | 127/169 [00:35<00:12,  3.47batch/s]Classifying:  76%|███████▌  | 128/169 [00:35<00:11,  3.61batch/s]Classifying:  76%|███████▋  | 129/169 [00:36<00:11,  3.63batch/s]Classifying:  77%|███████▋  | 130/169 [00:36<00:10,  3.69batch/s]Classifying:  78%|███████▊  | 131/169 [00:36<00:10,  3.67batch/s]Classifying:  78%|███████▊  | 132/169 [00:37<00:10,  3.61batch/s]Classifying:  79%|███████▊  | 133/169 [00:37<00:10,  3.54batch/s]Classifying:  79%|███████▉  | 134/169 [00:37<00:09,  3.60batch/s]Classifying:  80%|███████▉  | 135/169 [00:37<00:09,  3.77batch/s]Classifying:  80%|████████  | 136/169 [00:38<00:09,  3.62batch/s]Classifying:  81%|████████  | 137/169 [00:38<00:08,  3.59batch/s]Classifying:  82%|████████▏ | 138/169 [00:38<00:08,  3.60batch/s]Classifying:  82%|████████▏ | 139/169 [00:38<00:08,  3.57batch/s]Classifying:  83%|████████▎ | 140/169 [00:39<00:08,  3.62batch/s]Classifying:  83%|████████▎ | 141/169 [00:39<00:07,  3.51batch/s]Classifying:  84%|████████▍ | 142/169 [00:39<00:07,  3.51batch/s]Classifying:  85%|████████▍ | 143/169 [00:40<00:07,  3.56batch/s]Classifying:  85%|████████▌ | 144/169 [00:40<00:06,  3.61batch/s]Classifying:  86%|████████▌ | 145/169 [00:40<00:06,  3.54batch/s]Classifying:  86%|████████▋ | 146/169 [00:40<00:06,  3.52batch/s]Classifying:  87%|████████▋ | 147/169 [00:41<00:06,  3.65batch/s]Classifying:  88%|████████▊ | 148/169 [00:41<00:05,  3.78batch/s]Classifying:  88%|████████▊ | 149/169 [00:41<00:05,  3.78batch/s]Classifying:  89%|████████▉ | 150/169 [00:41<00:05,  3.73batch/s]Classifying:  89%|████████▉ | 151/169 [00:42<00:04,  3.73batch/s]Classifying:  90%|████████▉ | 152/169 [00:42<00:04,  3.67batch/s]Classifying:  91%|█████████ | 153/169 [00:42<00:04,  3.78batch/s]Classifying:  91%|█████████ | 154/169 [00:43<00:04,  3.61batch/s]Classifying:  92%|█████████▏| 155/169 [00:43<00:03,  3.75batch/s]Classifying:  92%|█████████▏| 156/169 [00:43<00:03,  3.76batch/s]Classifying:  93%|█████████▎| 157/169 [00:43<00:03,  3.50batch/s]Classifying:  93%|█████████▎| 158/169 [00:44<00:03,  3.46batch/s]Classifying:  94%|█████████▍| 159/169 [00:44<00:02,  3.60batch/s]Classifying:  95%|█████████▍| 160/169 [00:44<00:02,  3.52batch/s]Classifying:  95%|█████████▌| 161/169 [00:45<00:02,  3.61batch/s]Classifying:  96%|█████████▌| 162/169 [00:45<00:01,  3.60batch/s]Classifying:  96%|█████████▋| 163/169 [00:45<00:01,  3.40batch/s]Classifying:  97%|█████████▋| 164/169 [00:45<00:01,  3.47batch/s]Classifying:  98%|█████████▊| 165/169 [00:46<00:01,  3.63batch/s]Classifying:  98%|█████████▊| 166/169 [00:46<00:00,  3.60batch/s]Classifying:  99%|█████████▉| 167/169 [00:46<00:00,  3.72batch/s]Classifying:  99%|█████████▉| 168/169 [00:47<00:00,  3.52batch/s]Classifying: 100%|██████████| 169/169 [00:47<00:00,  3.91batch/s]Classifying: 100%|██████████| 169/169 [00:47<00:00,  3.58batch/s]
+
+================================================================================
+Model                    : resnet50  (mapping: naive)
+Total images classified  : 5400
+Correct predictions      : 2715
+Overall top-1 accuracy   : 50.28%
+Overall top-5 accuracy   : 59.28%
+Top-1 accuracy on the 82 classes that exist in ImageNet-1k (4920 images): 55.18%
+Total classification time: 47.23 seconds
+Avg time / image         : 8.75 ms
+================================================================================
+Per-class summary (class : correct / total -> accuracy | most common wrong prediction):
+  antelope       :   0 /  60 ->   0.00% | 'gazelle' x29
+  badger         :  56 /  60 ->  93.33% | 'Staffordshire bullterrier' x2
+  bat            :   0 /  60 ->   0.00% | 'titi' x3
+  bear           :  56 /  60 ->  93.33% | 'golden retriever' x1
+  bee            :  52 /  60 ->  86.67% | 'honeycomb' x4
+  beetle         :  57 /  60 ->  95.00% | 'fly' x1
+  bison          :  57 /  60 ->  95.00% | 'ox' x2
+  boar           :  46 /  60 ->  76.67% | 'hog' x12
+  butterfly      :   3 /  60 ->   5.00% | 'monarch' x31
+  cat            :  38 /  60 ->  63.33% | 'tabby' x20
+  caterpillar    :   0 /  60 ->   0.00% | 'centipede' x11
+  chimpanzee     :  60 /  60 -> 100.00% | -
+  cockroach      :  59 /  60 ->  98.33% | 'ground beetle' x1
+  cow            :   0 /  60 ->   0.00% | 'ox' x49
+  coyote         :  40 /  60 ->  66.67% | 'red wolf' x14
+  crab           :  59 /  60 ->  98.33% | 'American lobster' x1
+  crow           :   0 /  60 ->   0.00% | 'magpie' x16
+  deer           :   0 /  60 ->   0.00% | 'gazelle' x21
+  dog            :   2 /  60 ->   3.33% | 'golden retriever' x11
+  dolphin        :   0 /  60 ->   0.00% | 'tiger shark' x14
+  donkey         :   0 /  60 ->   0.00% | 'ox' x14
+  dragonfly      :  47 /  60 ->  78.33% | 'damselfly' x11
+  duck           :   0 /  60 ->   0.00% | 'drake' x26
+  eagle          :  56 /  60 ->  93.33% | 'kite' x3
+  elephant       :  47 /  60 ->  78.33% | 'tusker' x13
+  flamingo       :  54 /  60 ->  90.00% | 'nematode' x1
+  fly            :  58 /  60 ->  96.67% | 'cicada' x1
+  fox            :  60 /  60 -> 100.00% | -
+  goat           :   0 /  60 ->   0.00% | 'ram' x14
+  goldfish       :  57 /  60 ->  95.00% | 'beaker' x2
+  goose          :  55 /  60 ->  91.67% | 'black stork' x2
+  gorilla        :  58 /  60 ->  96.67% | 'three-toed sloth' x1
+  grasshopper    :  49 /  60 ->  81.67% | 'cricket' x7
+  hamster        :  53 /  60 ->  88.33% | 'fox squirrel' x3
+  hare           :  55 /  60 ->  91.67% | 'wood rabbit' x4
+  hedgehog       :   0 /  60 ->   0.00% | 'porcupine' x57
+  hippopotamus   :  56 /  60 ->  93.33% | 'triceratops' x3
+  hornbill       :  57 /  60 ->  95.00% | 'toucan' x2
+  horse          :   2 /  60 ->   3.33% | 'sorrel' x42
+  hummingbird    :  57 /  60 ->  95.00% | 'jacamar' x3
+  hyena          :  59 /  60 ->  98.33% | 'African hunting dog' x1
+  jellyfish      :  58 /  60 ->  96.67% | 'isopod' x1
+  kangaroo       :   0 /  60 ->   0.00% | 'wallaby' x51
+  koala          :  57 /  60 ->  95.00% | 'indri' x1
+  ladybug        :  54 /  60 ->  90.00% | 'leaf beetle' x3
+  leopard        :  52 /  60 ->  86.67% | 'jaguar' x4
+  lion           :  59 /  60 ->  98.33% | 'teddy' x1
+  lizard         :  12 /  60 ->  20.00% | 'whiptail' x12
+  lobster        :  59 /  60 ->  98.33% | 'crayfish' x1
+  mosquito       :   0 /  60 ->   0.00% | 'ant' x18
+  moth           :   0 /  60 ->   0.00% | 'ringlet' x18
+  mouse          :   0 /  60 ->   0.00% | 'hamster' x29
+  octopus        :   0 /  60 ->   0.00% | 'starfish' x20
+  okapi          :   0 /  60 ->   0.00% | 'zebra' x19
+  orangutan      :  58 /  60 ->  96.67% | 'barrow' x1
+  otter          :  57 /  60 ->  95.00% | 'mink' x2
+  owl            :  31 /  60 ->  51.67% | 'custard apple' x6
+  ox             :  45 /  60 ->  75.00% | 'oxcart' x3
+  oyster         :   0 /  60 ->   0.00% | 'hen-of-the-woods' x13
+  panda          :  60 /  60 -> 100.00% | -
+  parrot         :   0 /  60 ->   0.00% | 'macaw' x29
+  pelecaniformes :   0 /  60 ->   0.00% | 'pelican' x51
+  penguin        :  52 /  60 ->  86.67% | 'red-breasted merganser' x2
+  pig            :   0 /  60 ->   0.00% | 'hog' x57
+  pigeon         :   0 /  60 ->   0.00% | 'partridge' x17
+  porcupine      :  60 /  60 -> 100.00% | -
+  possum         :   0 /  60 ->   0.00% | 'polecat' x14
+  raccoon        :   0 /  60 ->   0.00% | 'grey fox' x16
+  rat            :   0 /  60 ->   0.00% | 'hamster' x25
+  reindeer       :   0 /  60 ->   0.00% | 'ibex' x29
+  rhinoceros     :   0 /  60 ->   0.00% | 'triceratops' x14
+  sandpiper      :  39 /  60 ->  65.00% | 'redshank' x10
+  seahorse       :   0 /  60 ->   0.00% | 'sea slug' x9
+  seal           :   1 /  60 ->   1.67% | 'sea lion' x48
+  shark          :  53 /  60 ->  88.33% | 'hammerhead' x5
+  sheep          :   0 /  60 ->   0.00% | 'ram' x44
+  snake          :  23 /  60 ->  38.33% | 'Indian cobra' x21
+  sparrow        :   0 /  60 ->   0.00% | 'brambling' x48
+  squid          :   0 /  60 ->   0.00% | 'nematode' x6
+  squirrel       :  59 /  60 ->  98.33% | 'comic book' x1
+  starfish       :  55 /  60 ->  91.67% | 'jellyfish' x2
+  swan           :   9 /  60 ->  15.00% | 'goose' x39
+  tiger          :  59 /  60 ->  98.33% | 'snow leopard' x1
+  turkey         :   0 /  60 ->   0.00% | 'hen' x15
+  turtle         :  18 /  60 ->  30.00% | 'loggerhead' x37
+  whale          :  46 /  60 ->  76.67% | 'tiger shark' x3
+  wolf           :  56 /  60 ->  93.33% | 'Norwegian elkhound' x1
+  wombat         :  59 /  60 ->  98.33% | 'koala' x1
+  woodpecker     :   0 /  60 ->   0.00% | 'black grouse' x13
+  zebra          :  59 /  60 ->  98.33% | 'hartebeest' x1
+================================================================================
+Saved model state_dict to /private/tmp/claude-501/-Users-chrisalpuerto-Desktop-PROJECTS-cpsc254/44449e7e-863b-499e-b3b9-86a2cda31190/scratchpad/naive.pth
+Saved results to ../results/animal_resnet50_naive.json
+Done.

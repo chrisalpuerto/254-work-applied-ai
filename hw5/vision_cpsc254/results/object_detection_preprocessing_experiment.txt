@@ -1,0 +1,7 @@
+YOLOv5s, confidence threshold 0.10 (to see low-confidence boxes)
+original (inference size 640)        cat 0.65, dog 0.50, person 0.26
+original, inference size 1280        person 0.41, cat 0.35, dog 0.31, person 0.30, person 0.21, dog 0.11
+upscaled 2x (LANCZOS), size 1280     person 0.45, cat 0.35, person 0.33, dog 0.28, dog 0.11
+autocontrast                         cat 0.65, dog 0.50, person 0.26
+contrast x1.5                        cat 0.65, dog 0.47, person 0.27, person 0.16, dog 0.13, person 0.11
+grayscale (3-channel)                dog 0.58, cat 0.52, person 0.36

@@ -1,0 +1,155 @@
+Reusing Chroma index /Users/chrisalpuerto/Desktop/PROJECTS/cpsc254/hw5/vision_cpsc254/skeleton/chroma_receipts/ (15 chunks)
+
+=== 0.jpg  [no-rag]  store=WALMART  matched_reference=None  (9.2s)
+    BANANAS                                      0.20
+    FRAP                                         5.48
+    DISCOUNT GIVEN                              -0.57
+    sum of items                                 5.11   (LLM subtotal=5.11, total=5.11)
+
+=== 1.jpg  [no-rag]  store=TRADER JOE'S  matched_reference=None  (34.6s)
+    CARROTS SHREDDED                             1.29
+    CUCUMBERS PERSIAN 1 LB                       1.99
+    TOMATOES CRUSHED NO SALT                     1.59
+    TOMATOES WHOLE NO SALT W/BASIL               1.59
+    ORGANIC OLD FASHIONED OATMEAL                2.69
+    MINI-PEARL TOMATOES                          2.49
+    SHREDDED MOZZARELLA LITE                     3.99
+    EGGS ORGANIC BROWN                           3.79
+    BEANS GARBANZO                               0.89
+    SPROUTED CA STYLE                            2.99
+    AVOCADOS HASS BAG 4CT                        3.99
+    APPLE BAG JAZZ 2 LB                          2.99
+    PEPPER BELL EACH XL RED                      0.99
+    GROCERY NON TAXABLE                          0.98
+    BANANAS ORGANIC                              0.87
+    CREAMY SALTED PEANUT BUTTER                  2.49
+    WHL WHT PITA BREAD                           1.69
+    GROCERY NON TAXABLE                          1.38
+    sum of items                                38.68   (LLM subtotal=38.68, total=38.68)
+
+=== 2.jpg  [no-rag]  store=Walmart  matched_reference=None  (6.5s)
+    7 GRAIN OATMEAL                              1.76
+    OT 2002 TUM                                  6.74
+    M ATHLETICS                                 24.97
+    DEXAS 15X20                                 12.97
+    sum of items                                46.44   (LLM subtotal=46.44, total=49.9)
+
+=== 3.jpg  [no-rag]  store=Walmart  matched_reference=None  (33.6s)
+    TATER TOTS                                   2.96
+    HARD/PROV/DC                                 9.68
+    SNACK BARS                                   4.98
+    HRI CL CHS                                   5.88
+    RI CL CHS                                    6.68
+    WRI CL CHS                                   6.88
+    HRI 12 U SG                                  6.88
+    HRI CL PEP                                   6.88
+    EARBUDS                                      4.88
+    SC BCN CHDDR                                 6.98
+    ARF THINBRST                                 9.72
+    HARD/PROV/DC                                 2.68
+    DV ASE OIL H                                 6.94
+    APPLE 3 BAG                                  6.47
+    STOK LT SUT                                  4.42
+    PEANUT BUTTR                                 6.44
+    Avo VERDE                                    2.98
+    ROLLS                                        1.28
+    BTS DRY BLON                                 6.68
+    GALE                                        32.00
+    TR HS FRH 4                                  2.14
+    BAGELS                                       4.66
+    4 GV SLIDERS                                 2.98
+    1 ACCESSORY                                  0.97
+    CHEEZE IT                                    4.00
+    DISCOUNT                                    -4.64
+    RITZ                                         2.18
+    RUFFLES                                      2.60
+    GV HNY GRHS                                  4.28
+    sum of items                               161.46   (LLM subtotal=161.46, total=None)
+
+=== 4.jpg  [no-rag]  store=WALMART  matched_reference=None  (60.0s)
+    PET TOY                                      1.97
+    PLOPPY PUPPY                                 1.97
+    SSSUPRENE S                                  4.97
+    2.5 SQUEAK                                   5.92
+    YUUNCHY DABEL                                3.77
+    DOG TREAT                                    2.92
+    PED PCH 1 002310011402                       0.50
+    PED PCH 1 002 310011802                      0.50
+    COUPON 23100 052310037000                   -1.00
+    HNYMUD SHORES                                3.98
+    FRENCH DRSNG                                 1.98
+    3 ORANGES                                    5.47
+    BABY CARROTS                                 1.45
+    COLLARDS oo0000c0odoes614KT                  1.24
+    CALZONE                                      2.59
+    44 RVW ONT                                  19.77
+    STKOBRLPLABL                                 1.97
+    STKOBRLPLABL                                 1.97
+    STKO SUNFLWR                                 0.97
+    STKO SUNFPLYR                                0.97
+    STKO SUNPLYR                                 0.97
+    STKO SUNFLWR                                 0.97
+    BLING BEADS                                  0.97
+    GREAT VALUE                                  9.97
+    LIPTON                                       4.49
+    DRY DOG                                     12.44
+    sum of items                                93.69   (LLM subtotal=93.62, total=98.21)
+
+=== 5.jpg  [no-rag]  store=Walmart  matched_reference=None  (17.9s)
+    VINYL GLOVES                                11.72
+    AJAX DISHLIM                                 2.96
+    ADVI. DUAL 18                                3.98
+    MCC/SCH PARS                                 0.00
+    sum of items                                18.66   (LLM subtotal=None, total=35.36)
+
+=== 6.jpg  [no-rag]  store=Trader Joe's  matched_reference=None  (25.2s)
+    HARVEST BREAD                                1.99
+    PASTA WHOLE WHEAT PENNE ORGANIC              1.49
+    BANANAS                                      2.28
+    MILK HALF GAL ALMOND UNSWEETENED             2.99
+    ALMOND BAG 1 LB                              1.49
+    ORGANIC VANILLA YOGURT 32 OZ                 3.29
+    CARROTS CUT & PEELED ORGANIC                 1.49
+    STRAWBERRIES ORGANIC 1 LB                    3.49
+    AVOCADOS HASS BAG 4CT                        2.99
+    UNSALTED BUTTER QUARTERS                     3.19
+    TJ'S STRING CHEESE                           3.99
+    VEG BROCCOLI FLORETS ORGANIC                 2.49
+    LENTILS RED SPLIT                            1.69
+    SALAD ORGANIC BABY SPINACH                   1.99
+    TJ'S HONEY NUT O'S CEREAL                    2.49
+    TJ'S CHICKEN BREASTS                         4.22
+    APPLE BAG JAZZ 2 LB                          2.69
+    POTATO BAG SWEET 2 LB                        1.79
+    HERB CILANTRO BUNCH                          0.99
+    BEANS BLACK                                  3.56
+    HUMMUS 7 OZ                                  1.99
+    GROUND TURKEY                                2.99
+    SHEET ITALIAN CHICKEN SAUSAGE                3.99
+    TJ'S HONEY NUT O'S CEREAL                    2.49
+    HARVEST BREAD                                1.99
+    sum of items                                64.04   (LLM subtotal=64.04, total=64.04)
+
+LLM (gpt-oss) item extraction, mode=no-rag
+receipt store           TP  pred  true   prec  recall       sum  subtotal   |err|
+0.jpg   Walmart          3     3     3   1.00    1.00      5.11      5.11    0.00
+1.jpg   Trader Joe's    18    18    18   1.00    1.00     38.68     38.68    0.00
+2.jpg   Walmart          4     4     4   1.00    1.00     46.44     46.44    0.00
+3.jpg   Walmart         15    29    28   0.52    0.54    161.46    139.44   22.02
+4.jpg   Walmart         19    26    26   0.73    0.73     93.69     93.62    0.07
+5.jpg   Walmart          3     4     5   0.75    0.60     18.66     32.82   14.16
+6.jpg   Trader Joe's    25    25    25   1.00    1.00     64.04     64.04    0.00
+OVERALL  items correct 87/109  precision=0.798  recall=0.798  F1=0.798  exact-name rate=0.609  receipts whose sum = subtotal: 4/7
+
+Tesseract + heuristic parser (shopping_summary.csv), same receipts
+receipt store           TP  pred  true   prec  recall       sum  subtotal   |err|
+0.jpg   Walmart          3     3     3   1.00    1.00      5.11      5.11    0.00
+1.jpg   Trader Joe's    18    18    18   1.00    1.00     38.68     38.68    0.00
+2.jpg   Walmart          4     4     4   1.00    1.00     46.44     46.44    0.00
+3.jpg   Walmart         15    28    28   0.54    0.54    152.34    139.44   12.90
+4.jpg   Walmart         24    26    26   0.92    0.92     93.67     93.62    0.05
+5.jpg   Walmart          3     3     5   1.00    0.60     18.66     32.82   14.16
+6.jpg   Trader Joe's    25    25    25   1.00    1.00     64.04     64.04    0.00
+OVERALL  items correct 92/109  precision=0.860  recall=0.844  F1=0.852  exact-name rate=0.772  receipts whose sum = subtotal: 4/7
+
+Saved /Users/chrisalpuerto/Desktop/PROJECTS/cpsc254/hw5/vision_cpsc254/skeleton/../results/rag_extraction_no-rag.json

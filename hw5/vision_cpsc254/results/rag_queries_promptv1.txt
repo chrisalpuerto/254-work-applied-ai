@@ -1,0 +1,54 @@
+Reusing Chroma index /Users/chrisalpuerto/Desktop/PROJECTS/cpsc254/hw5/vision_cpsc254/skeleton/chroma_receipts/ (15 chunks)
+
+Q: List every item bought at Trader Joe's in Dallas with its price.
+A: - R‑CARROTS SHREDDED 10 oz – $1.29  
+- R‑CUCUMBERS PERSIAN 1 lb – $1.99  
+- TOMATOES CRUSHED NO SALT – $1.59  
+- TOMATOES WHOLE NO SALT W/BASIL – $1.59  
+- ORGANIC OLD‑FASHIONED OATMEAL – $2.69  
+- MINI‑PEARL TOMATOES – $2.49  
+- PKG SHREDDED MOZZARELLA LITE T – $3.99  
+- EGGS 1 DOZ ORGANIC BROWN – $3.79  
+- BEANS GARBANZO – $0.89  
+- SPROUTED CA STYLE – $2.99  
+- A‑AVOCADOS HASS BAG 4 CT – $3.99  
+- A‑APPLE BAG JAZZ 2 lb – $2.99  
+- A‑PEPPER BELL EACH XL RED – $0.99  
+- BANANAS ORGANIC – $0.87  
+- CREAMY SALTED PEANUT BUTTER – $2.49  
+- WHL WHT PITA BREAD – $1.69
+   retrieved: 1.jpg#0 (d=0.207), 6.jpg#0 (d=0.265), 6.jpg#1 (d=0.268), 1.jpg#1 (d=0.338)
+Reusing Chroma index /Users/chrisalpuerto/Desktop/PROJECTS/cpsc254/hw5/vision_cpsc254/skeleton/chroma_receipts/ (15 chunks)
+
+Q: Identify and list all purchased items and prices on this receipt, and give the subtotal and total.   [with OCR text of 5.jpg]
+A: **Purchased items (receipt 5 – Walmart)**  
+
+| Item | Price |
+|------|-------|
+| Vinyl Gloves 019339700848 | $11.72 |
+| Ajax Dishlim | $2.96 |
+| Advil Dual 18 | $3.98 |
+| MCC/SCH Pars | $2.44 |
+| Vinyl Gloves 019339700845 | $11.72 |
+
+**Subtotal:** $32.82  
+**Total (including tax):** $35.36
+   retrieved: 5.jpg#0 (d=0.132), 3.jpg#2 (d=0.315), 5.jpg#1 (d=0.337), 4.jpg#1 (d=0.345)
+Reusing Chroma index /Users/chrisalpuerto/Desktop/PROJECTS/cpsc254/hw5/vision_cpsc254/skeleton/chroma_receipts/ (15 chunks)
+
+Q: Which pet items were bought on this receipt, and how much did they cost in total?   [with OCR text of 4.jpg]
+A: **Pet‑related items on the receipt**
+
+| Item | Unit price |
+|------|------------|
+| PET TOY | $1.97 |
+| FLOPPY PUPPY | $1.97 |
+| MUNCHY DMBEL | $3.77 |
+| DOG TREAT | $2.92 |
+| PED PCH (×2) | $0.50 each → $1.00 |
+| DRY DOG | $12.44 |
+
+**Total cost for pet items:** **$24.07**  
+
+*Sources: PET TOY, FLOPPY PUPPY, MUNCHY DMBEL, DOG TREAT, PED PCH (twice) listed in Reference excerpt 1; DRY DOG listed in Reference excerpt 2.*
+   retrieved: 4.jpg#0 (d=0.243), 4.jpg#1 (d=0.387), 3.jpg#2 (d=0.408), 4.jpg#2 (d=0.446)

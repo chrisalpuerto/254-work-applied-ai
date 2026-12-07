@@ -1,0 +1,1098 @@
+{
+  "model": "resnet50",
+  "device": "mps",
+  "total_images": 5400,
+  "correct": 3541,
+  "top1_accuracy": 65.57,
+  "top5_accuracy": 70.87,
+  "top1_accuracy_imagenet_classes": 89.42,
+  "classification_time_s": 48.06,
+  "unmapped_folders": [
+    "bat",
+    "caterpillar",
+    "crow",
+    "deer",
+    "dolphin",
+    "donkey",
+    "hedgehog",
+    "mosquito",
+    "moth",
+    "mouse",
+    "octopus",
+    "okapi",
+    "oyster",
+    "pigeon",
+    "possum",
+    "raccoon",
+    "rat",
+    "reindeer",
+    "rhinoceros",
+    "seahorse",
+    "sparrow",
+    "squid",
+    "turkey",
+    "woodpecker"
+  ],
+  "per_class": {
+    "antelope": {
+      "correct": 57,
+      "total": 60,
+      "accuracy": 95.0,
+      "in_imagenet": true,
+      "most_common_wrong": "'Ibizan hound' x1"
+    },
+    "badger": {
+      "correct": 56,
+      "total": 60,
+      "accuracy": 93.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'Staffordshire bullterrier' x2"
+    },
+    "bat": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'titi' x3"
+    },
+    "bear": {
+      "correct": 56,
+      "total": 60,
+      "accuracy": 93.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'golden retriever' x1"
+    },
+    "bee": {
+      "correct": 52,
+      "total": 60,
+      "accuracy": 86.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'honeycomb' x4"
+    },
+    "beetle": {
+      "correct": 57,
+      "total": 60,
+      "accuracy": 95.0,
+      "in_imagenet": true,
+      "most_common_wrong": "'fly' x1"
+    },
+    "bison": {
+      "correct": 57,
+      "total": 60,
+      "accuracy": 95.0,
+      "in_imagenet": true,
+      "most_common_wrong": "'ox' x2"
+    },
+    "boar": {
+      "correct": 60,
+      "total": 60,
+      "accuracy": 100.0,
+      "in_imagenet": true,
+      "most_common_wrong": "-"
+    },
+    "butterfly": {
+      "correct": 57,
+      "total": 60,
+      "accuracy": 95.0,
+      "in_imagenet": true,
+      "most_common_wrong": "'wall clock' x1"
+    },
+    "cat": {
+      "correct": 58,
+      "total": 60,
+      "accuracy": 96.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'lynx' x1"
+    },
+    "caterpillar": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'centipede' x11"
+    },
+    "chimpanzee": {
+      "correct": 60,
+      "total": 60,
+      "accuracy": 100.0,
+      "in_imagenet": true,
+      "most_common_wrong": "-"
+    },
+    "cockroach": {
+      "correct": 59,
+      "total": 60,
+      "accuracy": 98.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'ground beetle' x1"
+    },
+    "cow": {
+      "correct": 49,
+      "total": 60,
+      "accuracy": 81.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'sorrel' x2"
+    },
+    "coyote": {
+      "correct": 40,
+      "total": 60,
+      "accuracy": 66.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'red wolf' x14"
+    },
+    "crab": {
+      "correct": 59,
+      "total": 60,
+      "accuracy": 98.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'American lobster' x1"
+    },
+    "crow": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'magpie' x16"
+    },
+    "deer": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'gazelle' x21"
+    },
+    "dog": {
+      "correct": 59,
+      "total": 60,
+      "accuracy": 98.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'timber wolf' x1"
+    },
+    "dolphin": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'tiger shark' x14"
+    },
+    "donkey": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'ox' x14"
+    },
+    "dragonfly": {
+      "correct": 58,
+      "total": 60,
+      "accuracy": 96.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'quill' x1"
+    },
+    "duck": {
+      "correct": 31,
+      "total": 60,
+      "accuracy": 51.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'goose' x22"
+    },
+    "eagle": {
+      "correct": 56,
+      "total": 60,
+      "accuracy": 93.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'kite' x3"
+    },
+    "elephant": {
+      "correct": 60,
+      "total": 60,
+      "accuracy": 100.0,
+      "in_imagenet": true,
+      "most_common_wrong": "-"
+    },
+    "flamingo": {
+      "correct": 54,
+      "total": 60,
+      "accuracy": 90.0,
+      "in_imagenet": true,
+      "most_common_wrong": "'nematode' x1"
+    },
+    "fly": {
+      "correct": 58,
+      "total": 60,
+      "accuracy": 96.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'cicada' x1"
+    },
+    "fox": {
+      "correct": 60,
+      "total": 60,
+      "accuracy": 100.0,
+      "in_imagenet": true,
+      "most_common_wrong": "-"
+    },
+    "goat": {
+      "correct": 9,
+      "total": 60,
+      "accuracy": 15.0,
+      "in_imagenet": true,
+      "most_common_wrong": "'ram' x14"
+    },
+    "goldfish": {
+      "correct": 57,
+      "total": 60,
+      "accuracy": 95.0,
+      "in_imagenet": true,
+      "most_common_wrong": "'beaker' x2"
+    },
+    "goose": {
+      "correct": 55,
+      "total": 60,
+      "accuracy": 91.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'black stork' x2"
+    },
+    "gorilla": {
+      "correct": 58,
+      "total": 60,
+      "accuracy": 96.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'three-toed sloth' x1"
+    },
+    "grasshopper": {
+      "correct": 56,
+      "total": 60,
+      "accuracy": 93.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'tailed frog' x1"
+    },
+    "hamster": {
+      "correct": 53,
+      "total": 60,
+      "accuracy": 88.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'fox squirrel' x3"
+    },
+    "hare": {
+      "correct": 59,
+      "total": 60,
+      "accuracy": 98.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'Angora' x1"
+    },
+    "hedgehog": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'porcupine' x57"
+    },
+    "hippopotamus": {
+      "correct": 56,
+      "total": 60,
+      "accuracy": 93.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'triceratops' x3"
+    },
+    "hornbill": {
+      "correct": 57,
+      "total": 60,
+      "accuracy": 95.0,
+      "in_imagenet": true,
+      "most_common_wrong": "'toucan' x2"
+    },
+    "horse": {
+      "correct": 42,
+      "total": 60,
+      "accuracy": 70.0,
+      "in_imagenet": true,
+      "most_common_wrong": "'Saluki' x5"
+    },
+    "hummingbird": {
+      "correct": 57,
+      "total": 60,
+      "accuracy": 95.0,
+      "in_imagenet": true,
+      "most_common_wrong": "'jacamar' x3"
+    },
+    "hyena": {
+      "correct": 59,
+      "total": 60,
+      "accuracy": 98.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'African hunting dog' x1"
+    },
+    "jellyfish": {
+      "correct": 58,
+      "total": 60,
+      "accuracy": 96.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'isopod' x1"
+    },
+    "kangaroo": {
+      "correct": 51,
+      "total": 60,
+      "accuracy": 85.0,
+      "in_imagenet": true,
+      "most_common_wrong": "'gazelle' x3"
+    },
+    "koala": {
+      "correct": 57,
+      "total": 60,
+      "accuracy": 95.0,
+      "in_imagenet": true,
+      "most_common_wrong": "'indri' x1"
+    },
+    "ladybug": {
+      "correct": 54,
+      "total": 60,
+      "accuracy": 90.0,
+      "in_imagenet": true,
+      "most_common_wrong": "'leaf beetle' x3"
+    },
+    "leopard": {
+      "correct": 55,
+      "total": 60,
+      "accuracy": 91.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'jaguar' x4"
+    },
+    "lion": {
+      "correct": 59,
+      "total": 60,
+      "accuracy": 98.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'teddy' x1"
+    },
+    "lizard": {
+      "correct": 56,
+      "total": 60,
+      "accuracy": 93.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'African crocodile' x1"
+    },
+    "lobster": {
+      "correct": 60,
+      "total": 60,
+      "accuracy": 100.0,
+      "in_imagenet": true,
+      "most_common_wrong": "-"
+    },
+    "mosquito": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'ant' x18"
+    },
+    "moth": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'ringlet' x18"
+    },
+    "mouse": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'hamster' x29"
+    },
+    "octopus": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'starfish' x20"
+    },
+    "okapi": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'zebra' x19"
+    },
+    "orangutan": {
+      "correct": 58,
+      "total": 60,
+      "accuracy": 96.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'barrow' x1"
+    },
+    "otter": {
+      "correct": 57,
+      "total": 60,
+      "accuracy": 95.0,
+      "in_imagenet": true,
+      "most_common_wrong": "'mink' x2"
+    },
+    "owl": {
+      "correct": 31,
+      "total": 60,
+      "accuracy": 51.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'custard apple' x6"
+    },
+    "ox": {
+      "correct": 47,
+      "total": 60,
+      "accuracy": 78.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'oxcart' x3"
+    },
+    "oyster": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'hen-of-the-woods' x13"
+    },
+    "panda": {
+      "correct": 60,
+      "total": 60,
+      "accuracy": 100.0,
+      "in_imagenet": true,
+      "most_common_wrong": "-"
+    },
+    "parrot": {
+      "correct": 52,
+      "total": 60,
+      "accuracy": 86.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'jacamar' x2"
+    },
+    "pelecaniformes": {
+      "correct": 54,
+      "total": 60,
+      "accuracy": 90.0,
+      "in_imagenet": true,
+      "most_common_wrong": "'albatross' x1"
+    },
+    "penguin": {
+      "correct": 52,
+      "total": 60,
+      "accuracy": 86.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'red-breasted merganser' x2"
+    },
+    "pig": {
+      "correct": 59,
+      "total": 60,
+      "accuracy": 98.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'shower cap' x1"
+    },
+    "pigeon": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'partridge' x17"
+    },
+    "porcupine": {
+      "correct": 60,
+      "total": 60,
+      "accuracy": 100.0,
+      "in_imagenet": true,
+      "most_common_wrong": "-"
+    },
+    "possum": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'polecat' x14"
+    },
+    "raccoon": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'grey fox' x16"
+    },
+    "rat": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'hamster' x25"
+    },
+    "reindeer": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'ibex' x29"
+    },
+    "rhinoceros": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'triceratops' x14"
+    },
+    "sandpiper": {
+      "correct": 58,
+      "total": 60,
+      "accuracy": 96.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'brambling' x1"
+    },
+    "seahorse": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'sea slug' x9"
+    },
+    "seal": {
+      "correct": 48,
+      "total": 60,
+      "accuracy": 80.0,
+      "in_imagenet": true,
+      "most_common_wrong": "'otter' x5"
+    },
+    "shark": {
+      "correct": 58,
+      "total": 60,
+      "accuracy": 96.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'sturgeon' x1"
+    },
+    "sheep": {
+      "correct": 46,
+      "total": 60,
+      "accuracy": 76.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'kelpie' x4"
+    },
+    "snake": {
+      "correct": 58,
+      "total": 60,
+      "accuracy": 96.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'eel' x1"
+    },
+    "sparrow": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'brambling' x48"
+    },
+    "squid": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'nematode' x6"
+    },
+    "squirrel": {
+      "correct": 59,
+      "total": 60,
+      "accuracy": 98.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'comic book' x1"
+    },
+    "starfish": {
+      "correct": 55,
+      "total": 60,
+      "accuracy": 91.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'jellyfish' x2"
+    },
+    "swan": {
+      "correct": 9,
+      "total": 60,
+      "accuracy": 15.0,
+      "in_imagenet": true,
+      "most_common_wrong": "'goose' x39"
+    },
+    "tiger": {
+      "correct": 59,
+      "total": 60,
+      "accuracy": 98.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'snow leopard' x1"
+    },
+    "turkey": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'hen' x15"
+    },
+    "turtle": {
+      "correct": 60,
+      "total": 60,
+      "accuracy": 100.0,
+      "in_imagenet": true,
+      "most_common_wrong": "-"
+    },
+    "whale": {
+      "correct": 46,
+      "total": 60,
+      "accuracy": 76.67,
+      "in_imagenet": true,
+      "most_common_wrong": "'tiger shark' x3"
+    },
+    "wolf": {
+      "correct": 56,
+      "total": 60,
+      "accuracy": 93.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'Norwegian elkhound' x1"
+    },
+    "wombat": {
+      "correct": 59,
+      "total": 60,
+      "accuracy": 98.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'koala' x1"
+    },
+    "woodpecker": {
+      "correct": 0,
+      "total": 60,
+      "accuracy": 0.0,
+      "in_imagenet": false,
+      "most_common_wrong": "'black grouse' x13"
+    },
+    "zebra": {
+      "correct": 59,
+      "total": 60,
+      "accuracy": 98.33,
+      "in_imagenet": true,
+      "most_common_wrong": "'hartebeest' x1"
+    }
+  },
+  "label_mapping": {
+    "antelope": [
+      "hartebeest",
+      "impala",
+      "gazelle"
+    ],
+    "badger": [
+      "badger"
+    ],
+    "bat": [],
+    "bear": [
+      "brown bear",
+      "American black bear",
+      "ice bear",
+      "sloth bear"
+    ],
+    "bee": [
+      "bee"
+    ],
+    "beetle": [
+      "tiger beetle",
+      "ground beetle",
+      "long-horned beetle",
+      "leaf beetle",
+      "dung beetle",
+      "rhinoceros beetle",
+      "weevil"
+    ],
+    "bison": [
+      "bison"
+    ],
+    "boar": [
+      "hog",
+      "wild boar",
+      "warthog"
+    ],
+    "butterfly": [
+      "admiral",
+      "ringlet",
+      "monarch",
+      "cabbage butterfly",
+      "sulphur butterfly",
+      "lycaenid"
+    ],
+    "cat": [
+      "tabby",
+      "tiger cat",
+      "Persian cat",
+      "Siamese cat",
+      "Egyptian cat"
+    ],
+    "caterpillar": [],
+    "chimpanzee": [
+      "chimpanzee"
+    ],
+    "cockroach": [
+      "cockroach"
+    ],
+    "cow": [
+      "ox"
+    ],
+    "coyote": [
+      "coyote"
+    ],
+    "crab": [
+      "Dungeness crab",
+      "rock crab",
+      "fiddler crab",
+      "king crab",
+      "hermit crab"
+    ],
+    "crow": [],
+    "deer": [],
+    "dog": [
+      "Chihuahua",
+      "Japanese spaniel",
+      "Maltese dog",
+      "Pekinese",
+      "Shih-Tzu",
+      "Blenheim spaniel",
+      "papillon",
+      "toy terrier",
+      "Rhodesian ridgeback",
+      "Afghan hound",
+      "basset",
+      "beagle",
+      "bloodhound",
+      "bluetick",
+      "black-and-tan coonhound",
+      "Walker hound",
+      "English foxhound",
+      "redbone",
+      "borzoi",
+      "Irish wolfhound",
+      "Italian greyhound",
+      "whippet",
+      "Ibizan hound",
+      "Norwegian elkhound",
+      "otterhound",
+      "Saluki",
+      "Scottish deerhound",
+      "Weimaraner",
+      "Staffordshire bullterrier",
+      "American Staffordshire terrier",
+      "Bedlington terrier",
+      "Border terrier",
+      "Kerry blue terrier",
+      "Irish terrier",
+      "Norfolk terrier",
+      "Norwich terrier",
+      "Yorkshire terrier",
+      "wire-haired fox terrier",
+      "Lakeland terrier",
+      "Sealyham terrier",
+      "Airedale",
+      "cairn",
+      "Australian terrier",
+      "Dandie Dinmont",
+      "Boston bull",
+      "miniature schnauzer",
+      "giant schnauzer",
+      "standard schnauzer",
+      "Scotch terrier",
+      "Tibetan terrier",
+      "silky terrier",
+      "soft-coated wheaten terrier",
+      "West Highland white terrier",
+      "Lhasa",
+      "flat-coated retriever",
+      "curly-coated retriever",
+      "golden retriever",
+      "Labrador retriever",
+      "Chesapeake Bay retriever",
+      "German short-haired pointer",
+      "vizsla",
+      "English setter",
+      "Irish setter",
+      "Gordon setter",
+      "Brittany spaniel",
+      "clumber",
+      "English springer",
+      "Welsh springer spaniel",
+      "cocker spaniel",
+      "Sussex spaniel",
+      "Irish water spaniel",
+      "kuvasz",
+      "schipperke",
+      "groenendael",
+      "malinois",
+      "briard",
+      "kelpie",
+      "komondor",
+      "Old English sheepdog",
+      "Shetland sheepdog",
+      "collie",
+      "Border collie",
+      "Bouvier des Flandres",
+      "Rottweiler",
+      "German shepherd",
+      "Doberman",
+      "miniature pinscher",
+      "Greater Swiss Mountain dog",
+      "Bernese mountain dog",
+      "Appenzeller",
+      "EntleBucher",
+      "boxer",
+      "bull mastiff",
+      "Tibetan mastiff",
+      "French bulldog",
+      "Great Dane",
+      "Saint Bernard",
+      "Eskimo dog",
+      "malamute",
+      "Siberian husky",
+      "dalmatian",
+      "affenpinscher",
+      "basenji",
+      "pug",
+      "Leonberg",
+      "Newfoundland",
+      "Great Pyrenees",
+      "Samoyed",
+      "Pomeranian",
+      "chow",
+      "keeshond",
+      "Brabancon griffon",
+      "Pembroke",
+      "Cardigan",
+      "toy poodle",
+      "miniature poodle",
+      "standard poodle",
+      "Mexican hairless"
+    ],
+    "dolphin": [],
+    "donkey": [],
+    "dragonfly": [
+      "dragonfly",
+      "damselfly"
+    ],
+    "duck": [
+      "drake",
+      "red-breasted merganser"
+    ],
+    "eagle": [
+      "bald eagle"
+    ],
+    "elephant": [
+      "tusker",
+      "Indian elephant",
+      "African elephant"
+    ],
+    "flamingo": [
+      "flamingo"
+    ],
+    "fly": [
+      "fly"
+    ],
+    "fox": [
+      "red fox",
+      "kit fox",
+      "Arctic fox",
+      "grey fox"
+    ],
+    "goat": [
+      "ibex"
+    ],
+    "goldfish": [
+      "goldfish"
+    ],
+    "goose": [
+      "goose"
+    ],
+    "gorilla": [
+      "gorilla"
+    ],
+    "grasshopper": [
+      "grasshopper",
+      "cricket"
+    ],
+    "hamster": [
+      "hamster"
+    ],
+    "hare": [
+      "wood rabbit",
+      "hare"
+    ],
+    "hedgehog": [],
+    "hippopotamus": [
+      "hippopotamus"
+    ],
+    "hornbill": [
+      "hornbill"
+    ],
+    "horse": [
+      "sorrel"
+    ],
+    "hummingbird": [
+      "hummingbird"
+    ],
+    "hyena": [
+      "hyena"
+    ],
+    "jellyfish": [
+      "jellyfish"
+    ],
+    "kangaroo": [
+      "wallaby"
+    ],
+    "koala": [
+      "koala"
+    ],
+    "ladybug": [
+      "ladybug"
+    ],
+    "leopard": [
+      "leopard",
+      "snow leopard"
+    ],
+    "lion": [
+      "lion"
+    ],
+    "lizard": [
+      "banded gecko",
+      "common iguana",
+      "American chameleon",
+      "whiptail",
+      "agama",
+      "frilled lizard",
+      "alligator lizard",
+      "Gila monster",
+      "green lizard",
+      "African chameleon",
+      "Komodo dragon"
+    ],
+    "lobster": [
+      "American lobster",
+      "spiny lobster",
+      "crayfish"
+    ],
+    "mosquito": [],
+    "moth": [],
+    "mouse": [],
+    "octopus": [],
+    "okapi": [],
+    "orangutan": [
+      "orangutan"
+    ],
+    "otter": [
+      "otter"
+    ],
+    "owl": [
+      "great grey owl"
+    ],
+    "ox": [
+      "ox",
+      "water buffalo"
+    ],
+    "oyster": [],
+    "panda": [
+      "lesser panda",
+      "giant panda"
+    ],
+    "parrot": [
+      "African grey",
+      "macaw",
+      "sulphur-crested cockatoo",
+      "lorikeet"
+    ],
+    "pelecaniformes": [
+      "spoonbill",
+      "little blue heron",
+      "American egret",
+      "bittern",
+      "pelican"
+    ],
+    "penguin": [
+      "king penguin"
+    ],
+    "pig": [
+      "hog",
+      "wild boar",
+      "warthog"
+    ],
+    "pigeon": [],
+    "porcupine": [
+      "porcupine"
+    ],
+    "possum": [],
+    "raccoon": [],
+    "rat": [],
+    "reindeer": [],
+    "rhinoceros": [],
+    "sandpiper": [
+      "ruddy turnstone",
+      "red-backed sandpiper",
+      "redshank",
+      "dowitcher"
+    ],
+    "seahorse": [],
+    "seal": [
+      "sea lion"
+    ],
+    "shark": [
+      "great white shark",
+      "tiger shark",
+      "hammerhead"
+    ],
+    "sheep": [
+      "ram",
+      "bighorn"
+    ],
+    "snake": [
+      "thunder snake",
+      "ringneck snake",
+      "hognose snake",
+      "green snake",
+      "king snake",
+      "garter snake",
+      "water snake",
+      "vine snake",
+      "night snake",
+      "boa constrictor",
+      "rock python",
+      "Indian cobra",
+      "green mamba",
+      "sea snake",
+      "horned viper",
+      "diamondback",
+      "sidewinder"
+    ],
+    "sparrow": [],
+    "squid": [],
+    "squirrel": [
+      "fox squirrel"
+    ],
+    "starfish": [
+      "starfish"
+    ],
+    "swan": [
+      "black swan"
+    ],
+    "tiger": [
+      "tiger"
+    ],
+    "turkey": [],
+    "turtle": [
+      "loggerhead",
+      "leatherback turtle",
+      "mud turtle",
+      "terrapin",
+      "box turtle"
+    ],
+    "whale": [
+      "grey whale",
+      "killer whale"
+    ],
+    "wolf": [
+      "timber wolf",
+      "white wolf",
+      "red wolf"
+    ],
+    "wombat": [
+      "wombat"
+    ],
+    "woodpecker": [],
+    "zebra": [
+      "zebra"
+    ]
+  },
+  "mapping": "curated"
+}

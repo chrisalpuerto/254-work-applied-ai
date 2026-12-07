@@ -1,0 +1,9 @@
+0.jpg: Walmart         3 items  sum=$5.11  printed total=$5.11
+1.jpg: Trader Joe's   18 items  sum=$38.68  printed total=$38.68
+2.jpg: Walmart         4 items  sum=$46.44  printed total=$49.90
+3.jpg: Walmart        28 items  sum=$152.34  printed total=$144.02
+4.jpg: Walmart        26 items  sum=$93.67  printed total=$98.21
+5.jpg: Walmart         3 items  sum=$18.66  printed total=not found
+6.jpg: Trader Joe's   25 items  sum=$64.04  printed total=$64.04
+Wrote 120 rows to shopping_summary.csv
+Wrote raw OCR text of 7 receipts to extracted_receipt_contents.txt

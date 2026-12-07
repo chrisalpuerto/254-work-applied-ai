@@ -1,0 +1,29 @@
+# CPSC 254 - Assignment 5 (Python 3.13; tested with torch 2.15 / torchvision 0.29 on Apple M5)
+torch
+torchvision
+numpy
+pandas
+pillow
+opencv-python
+matplotlib
+tqdm
+pytest
+python-Levenshtein
+# Part 2a: also install the Tesseract binary (macOS: brew install tesseract, Colab: apt-get install tesseract-ocr)
+pytesseract
+# Part 2b: RAG (gpt-oss + qwen3-embedding on NRP Nautilus, Chroma)
+python-dotenv
+openai
+langchain-core
+langchain-openai
+langchain-text-splitters
+langchain-chroma
+chromadb
+# Part 4: YOLOv5 via torch.hub (the hub repo imports these)
+ultralytics
+gitpython
+pyyaml
+requests
+scipy
+seaborn
+psutil

@@ -1,0 +1,22 @@
+🔍 Loading model...
+🖼️ Loading image...
+   ../datasets/objects/objects.jpg: 600x400 px
+🚀 Performing object detection...
+
+✅ Objects detected:
+ - dog: 0.83
+ - cat: 0.82
+ - person: 0.37
+ - bed: 0.26
+
+🏷️ Ground-truth objects (actual): ['cat', 'person', 'dog']
+🤖 Predicted objects (YOLO):     ['dog', 'cat', 'person', 'bed']
+📊 Correctly detected 3/3; missing: none; extra detections: ['bed']
+
+📦 Bounding boxes:
+dog: 316,101,565,396 (conf=0.83)
+cat: 46,79,331,395 (conf=0.82)
+person: 31,21,596,393 (conf=0.37)
+bed: 31,18,595,394 (conf=0.26)
+
+💾 Saved annotated image to ../results/objects_detected_yolov5x.jpg

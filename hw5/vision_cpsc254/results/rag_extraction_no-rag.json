@@ -1,0 +1,631 @@
+{
+  "mode": "no-rag",
+  "chat_model": "gpt-oss",
+  "embedding_model": "qwen3-embedding",
+  "k": 4,
+  "overall": {
+    "tp": 87,
+    "n_pred": 109,
+    "n_true": 109,
+    "precision": 0.7981651376146789,
+    "recall": 0.7981651376146789,
+    "f1": 0.7981651376146789,
+    "exact_name_rate": 0.6091954022988506,
+    "receipts_sum_exact": 4
+  },
+  "per_receipt": [
+    {
+      "tp": 3,
+      "n_pred": 3,
+      "n_true": 3,
+      "exact_names": 3,
+      "receipt": "0.jpg",
+      "store": "Walmart",
+      "precision": 1.0,
+      "recall": 1.0,
+      "pred_sum": 5.11,
+      "subtotal": 5.11,
+      "sum_error": 0.0
+    },
+    {
+      "tp": 18,
+      "n_pred": 18,
+      "n_true": 18,
+      "exact_names": 11,
+      "receipt": "1.jpg",
+      "store": "Trader Joe's",
+      "precision": 1.0,
+      "recall": 1.0,
+      "pred_sum": 38.68,
+      "subtotal": 38.68,
+      "sum_error": 0.0
+    },
+    {
+      "tp": 4,
+      "n_pred": 4,
+      "n_true": 4,
+      "exact_names": 2,
+      "receipt": "2.jpg",
+      "store": "Walmart",
+      "precision": 1.0,
+      "recall": 1.0,
+      "pred_sum": 46.44,
+      "subtotal": 46.44,
+      "sum_error": 0.0
+    },
+    {
+      "tp": 15,
+      "n_pred": 29,
+      "n_true": 28,
+      "exact_names": 11,
+      "receipt": "3.jpg",
+      "store": "Walmart",
+      "precision": 0.5172413793103449,
+      "recall": 0.5357142857142857,
+      "pred_sum": 161.46,
+      "subtotal": 139.44,
+      "sum_error": 22.02
+    },
+    {
+      "tp": 19,
+      "n_pred": 26,
+      "n_true": 26,
+      "exact_names": 12,
+      "receipt": "4.jpg",
+      "store": "Walmart",
+      "precision": 0.7307692307692307,
+      "recall": 0.7307692307692307,
+      "pred_sum": 93.69,
+      "subtotal": 93.62,
+      "sum_error": 0.07
+    },
+    {
+      "tp": 3,
+      "n_pred": 4,
+      "n_true": 5,
+      "exact_names": 2,
+      "receipt": "5.jpg",
+      "store": "Walmart",
+      "precision": 0.75,
+      "recall": 0.6,
+      "pred_sum": 18.66,
+      "subtotal": 32.82,
+      "sum_error": 14.16
+    },
+    {
+      "tp": 25,
+      "n_pred": 25,
+      "n_true": 25,
+      "exact_names": 12,
+      "receipt": "6.jpg",
+      "store": "Trader Joe's",
+      "precision": 1.0,
+      "recall": 1.0,
+      "pred_sum": 64.04,
+      "subtotal": 64.04,
+      "sum_error": 0.0
+    }
+  ],
+  "results": [
+    {
+      "receipt": "0.jpg",
+      "mode": "no-rag",
+      "store": "WALMART",
+      "matched_reference": null,
+      "items": [
+        [
+          "BANANAS",
+          0.2
+        ],
+        [
+          "FRAP",
+          5.48
+        ],
+        [
+          "DISCOUNT GIVEN",
+          -0.57
+        ]
+      ],
+      "subtotal": 5.11,
+      "total": 5.11,
+      "retrieved": [],
+      "latency_s": 9.2
+    },
+    {
+      "receipt": "1.jpg",
+      "mode": "no-rag",
+      "store": "TRADER JOE'S",
+      "matched_reference": null,
+      "items": [
+        [
+          "CARROTS SHREDDED",
+          1.29
+        ],
+        [
+          "CUCUMBERS PERSIAN 1 LB",
+          1.99
+        ],
+        [
+          "TOMATOES CRUSHED NO SALT",
+          1.59
+        ],
+        [
+          "TOMATOES WHOLE NO SALT W/BASIL",
+          1.59
+        ],
+        [
+          "ORGANIC OLD FASHIONED OATMEAL",
+          2.69
+        ],
+        [
+          "MINI-PEARL TOMATOES",
+          2.49
+        ],
+        [
+          "SHREDDED MOZZARELLA LITE",
+          3.99
+        ],
+        [
+          "EGGS ORGANIC BROWN",
+          3.79
+        ],
+        [
+          "BEANS GARBANZO",
+          0.89
+        ],
+        [
+          "SPROUTED CA STYLE",
+          2.99
+        ],
+        [
+          "AVOCADOS HASS BAG 4CT",
+          3.99
+        ],
+        [
+          "APPLE BAG JAZZ 2 LB",
+          2.99
+        ],
+        [
+          "PEPPER BELL EACH XL RED",
+          0.99
+        ],
+        [
+          "GROCERY NON TAXABLE",
+          0.98
+        ],
+        [
+          "BANANAS ORGANIC",
+          0.87
+        ],
+        [
+          "CREAMY SALTED PEANUT BUTTER",
+          2.49
+        ],
+        [
+          "WHL WHT PITA BREAD",
+          1.69
+        ],
+        [
+          "GROCERY NON TAXABLE",
+          1.38
+        ]
+      ],
+      "subtotal": 38.68,
+      "total": 38.68,
+      "retrieved": [],
+      "latency_s": 34.6
+    },
+    {
+      "receipt": "2.jpg",
+      "mode": "no-rag",
+      "store": "Walmart",
+      "matched_reference": null,
+      "items": [
+        [
+          "7 GRAIN OATMEAL",
+          1.76
+        ],
+        [
+          "OT 2002 TUM",
+          6.74
+        ],
+        [
+          "M ATHLETICS",
+          24.97
+        ],
+        [
+          "DEXAS 15X20",
+          12.97
+        ]
+      ],
+      "subtotal": 46.44,
+      "total": 49.9,
+      "retrieved": [],
+      "latency_s": 6.5
+    },
+    {
+      "receipt": "3.jpg",
+      "mode": "no-rag",
+      "store": "Walmart",
+      "matched_reference": null,
+      "items": [
+        [
+          "TATER TOTS",
+          2.96
+        ],
+        [
+          "HARD/PROV/DC",
+          9.68
+        ],
+        [
+          "SNACK BARS",
+          4.98
+        ],
+        [
+          "HRI CL CHS",
+          5.88
+        ],
+        [
+          "RI CL CHS",
+          6.68
+        ],
+        [
+          "WRI CL CHS",
+          6.88
+        ],
+        [
+          "HRI 12 U SG",
+          6.88
+        ],
+        [
+          "HRI CL PEP",
+          6.88
+        ],
+        [
+          "EARBUDS",
+          4.88
+        ],
+        [
+          "SC BCN CHDDR",
+          6.98
+        ],
+        [
+          "ARF THINBRST",
+          9.72
+        ],
+        [
+          "HARD/PROV/DC",
+          2.68
+        ],
+        [
+          "DV ASE OIL H",
+          6.94
+        ],
+        [
+          "APPLE 3 BAG",
+          6.47
+        ],
+        [
+          "STOK LT SUT",
+          4.42
+        ],
+        [
+          "PEANUT BUTTR",
+          6.44
+        ],
+        [
+          "Avo VERDE",
+          2.98
+        ],
+        [
+          "ROLLS",
+          1.28
+        ],
+        [
+          "BTS DRY BLON",
+          6.68
+        ],
+        [
+          "GALE",
+          32.0
+        ],
+        [
+          "TR HS FRH 4",
+          2.14
+        ],
+        [
+          "BAGELS",
+          4.66
+        ],
+        [
+          "4 GV SLIDERS",
+          2.98
+        ],
+        [
+          "1 ACCESSORY",
+          0.97
+        ],
+        [
+          "CHEEZE IT",
+          4.0
+        ],
+        [
+          "DISCOUNT",
+          -4.64
+        ],
+        [
+          "RITZ",
+          2.18
+        ],
+        [
+          "RUFFLES",
+          2.6
+        ],
+        [
+          "GV HNY GRHS",
+          4.28
+        ]
+      ],
+      "subtotal": 161.46,
+      "total": null,
+      "retrieved": [],
+      "latency_s": 33.6
+    },
+    {
+      "receipt": "4.jpg",
+      "mode": "no-rag",
+      "store": "WALMART",
+      "matched_reference": null,
+      "items": [
+        [
+          "PET TOY",
+          1.97
+        ],
+        [
+          "PLOPPY PUPPY",
+          1.97
+        ],
+        [
+          "SSSUPRENE S",
+          4.97
+        ],
+        [
+          "2.5 SQUEAK",
+          5.92
+        ],
+        [
+          "YUUNCHY DABEL",
+          3.77
+        ],
+        [
+          "DOG TREAT",
+          2.92
+        ],
+        [
+          "PED PCH 1 002310011402",
+          0.5
+        ],
+        [
+          "PED PCH 1 002 310011802",
+          0.5
+        ],
+        [
+          "COUPON 23100 052310037000",
+          -1.0
+        ],
+        [
+          "HNYMUD SHORES",
+          3.98
+        ],
+        [
+          "FRENCH DRSNG",
+          1.98
+        ],
+        [
+          "3 ORANGES",
+          5.47
+        ],
+        [
+          "BABY CARROTS",
+          1.45
+        ],
+        [
+          "COLLARDS oo0000c0odoes614KT",
+          1.24
+        ],
+        [
+          "CALZONE",
+          2.59
+        ],
+        [
+          "44 RVW ONT",
+          19.77
+        ],
+        [
+          "STKOBRLPLABL",
+          1.97
+        ],
+        [
+          "STKOBRLPLABL",
+          1.97
+        ],
+        [
+          "STKO SUNFLWR",
+          0.97
+        ],
+        [
+          "STKO SUNFPLYR",
+          0.97
+        ],
+        [
+          "STKO SUNPLYR",
+          0.97
+        ],
+        [
+          "STKO SUNFLWR",
+          0.97
+        ],
+        [
+          "BLING BEADS",
+          0.97
+        ],
+        [
+          "GREAT VALUE",
+          9.97
+        ],
+        [
+          "LIPTON",
+          4.49
+        ],
+        [
+          "DRY DOG",
+          12.44
+        ]
+      ],
+      "subtotal": 93.62,
+      "total": 98.21,
+      "retrieved": [],
+      "latency_s": 60.0
+    },
+    {
+      "receipt": "5.jpg",
+      "mode": "no-rag",
+      "store": "Walmart",
+      "matched_reference": null,
+      "items": [
+        [
+          "VINYL GLOVES",
+          11.72
+        ],
+        [
+          "AJAX DISHLIM",
+          2.96
+        ],
+        [
+          "ADVI. DUAL 18",
+          3.98
+        ],
+        [
+          "MCC/SCH PARS",
+          0.0
+        ]
+      ],
+      "subtotal": null,
+      "total": 35.36,
+      "retrieved": [],
+      "latency_s": 17.9
+    },
+    {
+      "receipt": "6.jpg",
+      "mode": "no-rag",
+      "store": "Trader Joe's",
+      "matched_reference": null,
+      "items": [
+        [
+          "HARVEST BREAD",
+          1.99
+        ],
+        [
+          "PASTA WHOLE WHEAT PENNE ORGANIC",
+          1.49
+        ],
+        [
+          "BANANAS",
+          2.28
+        ],
+        [
+          "MILK HALF GAL ALMOND UNSWEETENED",
+          2.99
+        ],
+        [
+          "ALMOND BAG 1 LB",
+          1.49
+        ],
+        [
+          "ORGANIC VANILLA YOGURT 32 OZ",
+          3.29
+        ],
+        [
+          "CARROTS CUT & PEELED ORGANIC",
+          1.49
+        ],
+        [
+          "STRAWBERRIES ORGANIC 1 LB",
+          3.49
+        ],
+        [
+          "AVOCADOS HASS BAG 4CT",
+          2.99
+        ],
+        [
+          "UNSALTED BUTTER QUARTERS",
+          3.19
+        ],
+        [
+          "TJ'S STRING CHEESE",
+          3.99
+        ],
+        [
+          "VEG BROCCOLI FLORETS ORGANIC",
+          2.49
+        ],
+        [
+          "LENTILS RED SPLIT",
+          1.69
+        ],
+        [
+          "SALAD ORGANIC BABY SPINACH",
+          1.99
+        ],
+        [
+          "TJ'S HONEY NUT O'S CEREAL",
+          2.49
+        ],
+        [
+          "TJ'S CHICKEN BREASTS",
+          4.22
+        ],
+        [
+          "APPLE BAG JAZZ 2 LB",
+          2.69
+        ],
+        [
+          "POTATO BAG SWEET 2 LB",
+          1.79
+        ],
+        [
+          "HERB CILANTRO BUNCH",
+          0.99
+        ],
+        [
+          "BEANS BLACK",
+          3.56
+        ],
+        [
+          "HUMMUS 7 OZ",
+          1.99
+        ],
+        [
+          "GROUND TURKEY",
+          2.99
+        ],
+        [
+          "SHEET ITALIAN CHICKEN SAUSAGE",
+          3.99
+        ],
+        [
+          "TJ'S HONEY NUT O'S CEREAL",
+          2.49
+        ],
+        [
+          "HARVEST BREAD",
+          1.99
+        ]
+      ],
+      "subtotal": 64.04,
+      "total": 64.04,
+      "retrieved": [],
+      "latency_s": 25.2
+    }
+  ]
+}

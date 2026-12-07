@@ -1,0 +1,11 @@
+image       variant      naive pipeline      full pipeline       
+digit2      original     ok  2 (p=1.00)     ok  2 (p=1.00)
+digit2      paper-photo  BAD 8 (p=1.00)     ok  2 (p=1.00)
+digit4      original     ok  4 (p=1.00)     ok  4 (p=1.00)
+digit4      paper-photo  BAD 8 (p=1.00)     ok  4 (p=1.00)
+digit6      original     ok  6 (p=1.00)     ok  6 (p=1.00)
+digit6      paper-photo  BAD 8 (p=1.00)     ok  6 (p=1.00)
+digit8      original     ok  8 (p=1.00)     ok  8 (p=1.00)
+digit8      paper-photo  ok  8 (p=1.00)     ok  8 (p=1.00)
+
+Accuracy  naive: 5/8   full: 8/8

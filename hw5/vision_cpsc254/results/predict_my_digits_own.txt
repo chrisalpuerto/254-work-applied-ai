@@ -1,0 +1,8 @@
+Prediction for my2.png: 2 (conf=1.0000)
+Prediction for my4.webp: 4 (conf=0.9995)
+Prediction for my6.png: 8 (conf=0.8781)
+Prediction for my8.png: 8 (conf=1.0000)
+my2.png 2:1.000, 1:0.000, 7:0.000
+my4.webp 4:0.999, 9:0.001, 7:0.000
+my6.png 8:0.878, 6:0.105, 0:0.010
+my8.png 8:1.000, 9:0.000, 2:0.000

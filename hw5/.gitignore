@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.DS_Store
+# downloaded / regenerated artifacts
+vision_cpsc254/skeleton/MNIST/
+vision_cpsc254/skeleton/*.pt
+vision_cpsc254/skeleton/chroma_receipts/
+vision_cpsc254/skeleton/.pytest_cache/
+vision_cpsc254/results/ablation_no_augment.pth

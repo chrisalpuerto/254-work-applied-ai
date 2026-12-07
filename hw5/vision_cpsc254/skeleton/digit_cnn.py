@@ -19,7 +19,11 @@ NUM_EPOCHS = 10
 class CNN(nn.Module):
     def __init__(self):
         super(CNN, self).__init__()
-        # TODO: Make your convolutional, pooling, flattening, and fully connected layers here
+        # 1x28x28 -> conv(5x5) -> 10x24x24 -> maxpool(2) -> 10x12x12 = 1440 features
+        self.conv1 = nn.Conv2d(1, 10, kernel_size=5)
+        self.pool = nn.MaxPool2d(2, 2)
+        self.fc1 = nn.Linear(10 * 12 * 12, 128)
+        self.fc2 = nn.Linear(128, 10)
     
     def forward(self, x):
         x = self.pool(F.relu(self.conv1(x)))
@@ -78,4 +82,4 @@ with torch.no_grad(): # disabling gradient tracking
 print(f"Test Accuracy: {correct / total * 100:.2f}%")
 
 # Save the model parameters that can be loaded later
-# torch.save(model.state_dict(), "my_cnn.ph")
+torch.save(model.state_dict(), "digit_cnn.pth")

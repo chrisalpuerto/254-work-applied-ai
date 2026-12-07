@@ -1,0 +1,32 @@
+Using device: mps
+Data augmentation: on
+CNN(
+  (conv1): Conv2d(1, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (bn1): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (conv2): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (bn2): BatchNorm2d(64, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (conv3): Conv2d(64, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+  (bn3): BatchNorm2d(128, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)
+  (pool): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  (dropout): Dropout(p=0.3, inplace=False)
+  (fc1): Linear(in_features=1152, out_features=128, bias=True)
+  (fc2): Linear(in_features=128, out_features=10, bias=True)
+)
+Trainable parameters: 241,994
+Epoch 01  Train loss: 0.2661  Test Acc: 98.6900%  lr=9.89e-04  (7s)
+Epoch 02  Train loss: 0.0944  Test Acc: 98.9000%  lr=9.57e-04  (13s)
+Epoch 03  Train loss: 0.0744  Test Acc: 99.2100%  lr=9.05e-04  (19s)
+Epoch 04  Train loss: 0.0653  Test Acc: 99.3300%  lr=8.35e-04  (25s)
+Epoch 05  Train loss: 0.0565  Test Acc: 99.2100%  lr=7.50e-04  (32s)
+Epoch 06  Train loss: 0.0501  Test Acc: 99.2700%  lr=6.55e-04  (38s)
+Epoch 07  Train loss: 0.0484  Test Acc: 99.2700%  lr=5.52e-04  (45s)
+Epoch 08  Train loss: 0.0435  Test Acc: 99.4100%  lr=4.48e-04  (51s)
+Epoch 09  Train loss: 0.0373  Test Acc: 99.5000%  lr=3.45e-04  (57s)
+Epoch 10  Train loss: 0.0356  Test Acc: 99.5000%  lr=2.50e-04  (64s)
+Epoch 11  Train loss: 0.0340  Test Acc: 99.4400%  lr=1.65e-04  (71s)
+Epoch 12  Train loss: 0.0295  Test Acc: 99.5500%  lr=9.55e-05  (78s)
+Epoch 13  Train loss: 0.0269  Test Acc: 99.6100%  lr=4.32e-05  (84s)
+Epoch 14  Train loss: 0.0241  Test Acc: 99.6000%  lr=1.09e-05  (91s)
+Epoch 15  Train loss: 0.0236  Test Acc: 99.6200%  lr=0.00e+00  (98s)
+Best Test Accuracy during run: 99.6200% (epoch 15) -> saved to improved_digit_cnn.pth
+Total training time: 97.6s

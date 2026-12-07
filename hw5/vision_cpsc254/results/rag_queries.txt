@@ -1,0 +1,78 @@
+Reusing Chroma index /Users/chrisalpuerto/Desktop/PROJECTS/cpsc254/hw5/vision_cpsc254/skeleton/chroma_receipts/ (15 chunks)
+
+Q: List every item bought at Trader Joe's in Dallas with its price.
+A: R‑CARROTS SHREDDED 10 oz – $1.29  
+R‑CUCUMBERS PERSIAN 1 lb – $1.99  
+TOMATOES CRUSHED NO SALT – $1.59  
+TOMATOES WHOLE NO SALT W/BASIL – $1.59  
+ORGANIC OLD‑FASHIONED OATMEAL – $2.69  
+MINI‑PEARL TOMATOES – $2.49  
+PKG SHREDDED MOZZARELLA LITE T – $3.99  
+EGGS 1 DOZ ORGANIC BROWN – $3.79  
+BEANS GARBANZO – $0.89  
+SPROUTED CA STYLE – $2.99  
+A‑AVOCADOS HASS BAG 4CT – $3.99  
+A‑APPLE BAG JAZZ 2 lb – $2.99  
+A‑PEPPER BELL EACH XL RED – $0.99  
+GROCERY NON TAXABLE – $0.98  
+BANANAS ORGANIC – $0.87  
+CREAMY SALTED PEANUT BUTTER – $2.49  
+WHL WHT PITA BREAD – $1.69  
+GROCERY NON TAXABLE – $1.38  
+
+Subtotal matches printed $38.68.
+   retrieved: 1.jpg#0 (d=0.207), 6.jpg#0 (d=0.265), 6.jpg#1 (d=0.268), 1.jpg#1 (d=0.338)
+Reusing Chroma index /Users/chrisalpuerto/Desktop/PROJECTS/cpsc254/hw5/vision_cpsc254/skeleton/chroma_receipts/ (15 chunks)
+
+Q: Identify and list all purchased items and prices on this receipt, and give the subtotal and total.   [with OCR text of 5.jpg]
+A: Purchased items:
+
+- VINYL GLOVES 019339700848 $11.72  
+- AJAX DISHLIM 003500049863 $2.96  
+- ADVIL DUAL18 030573014718 $3.98  
+- MCC/SCH PARS 005210000738 $2.44  
+- VINYL GLOVES 019339700845 $11.72  
+
+Subtotal: $32.82  
+Total (including tax): $35.36
+   retrieved: 5.jpg#0 (d=0.131), 3.jpg#2 (d=0.315), 5.jpg#1 (d=0.336), 4.jpg#1 (d=0.344)
+Reusing Chroma index /Users/chrisalpuerto/Desktop/PROJECTS/cpsc254/hw5/vision_cpsc254/skeleton/chroma_receipts/ (15 chunks)
+
+Q: Which pet items were bought on this receipt, and how much did they cost in total?   [with OCR text of 4.jpg]
+A: Pet items on the receipt and their prices  
+
+- PET TOY – $1.97  
+- FLOPPY PUPPY – $1.97  
+- SSSUPREME S – $4.97  
+- 2.5 SQUEAK – $5.92  
+- MUNCHY DMBEL – $3.77  
+- DOG TREAT – $2.92  
+- PED PCH (x2) – $0.50 each → $1.00 total  
+- DRY DOG – $12.44  
+
+**Total cost for pet items: $34.96**
+   retrieved: 4.jpg#0 (d=0.243), 4.jpg#1 (d=0.387), 3.jpg#2 (d=0.409), 4.jpg#2 (d=0.446)
+Reusing Chroma index /Users/chrisalpuerto/Desktop/PROJECTS/cpsc254/hw5/vision_cpsc254/skeleton/chroma_receipts/ (15 chunks)
+
+Q: The OCR read some prices on this receipt wrong. Which lines did the OCR get wrong, and what are the correct values?   [with OCR text of 3.jpg]
+A: **Lines where the OCR price (or sign) is wrong and the correct value from the receipt**
+
+| Receipt line (as OCR) | OCR price shown | Correct price (reference) |
+|-----------------------|----------------|---------------------------|
+| HARD/PROV/DC 007874219410 | **9.68** | **2.68** |
+| RI CL CHS 003120606000 | **6.68** | **5.88** |
+| WRI CL CHS _ 003120606000 (voided) | **6.88‑0** | **‑5.88** |
+| HRI 12 U SG 003120535000 | **6.88** | **5.88** |
+| HRI CL PEP 003120607000 | **6.88** | **5.88** |
+| DV ASE OIL H 001111101220 | **6.94** | **5.94** |
+| PEANUT BUTTR 005160026499 | **6.44** | **5.44** |
+| BTS DRY BLON 801072402746 | **6.68** | **6.58** |
+| TR HS FRH 4 002240062190 | **2.14 %** (mis‑read) | **2.74** |
+| BAGELS 001376402801 | **4.66** | **4.56** |
+| RITZ 004400088210 | **2.18** | **2.78** |
+| RUFFLES 002840020942 | **2.60** | **2.50** |
+| GV HNY GRHS 007874201263 | **4.28** | **1.28** |
+| SUBTOTAL | **439.44** | **139.44** |
+
+All other lines (e.g., TATER TOTS 2.96, SNACK BARS 4.98, HRI CL CHS 5.88, EARBUDS 4.88, SC BCN CHDDR 6.98, ABF THINBRST 9.72, DV RSE OIL M 5.94, APPLE 3 BAG 6.47, STOK LT SWT 4.42, AVO VERDE 2.98, ROLLS 1.28, GV SLIDERS 2.98, ACCESSORY 0.97, CHEEZE IT 4.00, GALE 32.00, etc.) match the reference values.
+   retrieved: 3.jpg#0 (d=0.299), 3.jpg#1 (d=0.306), 3.jpg#2 (d=0.368), 4.jpg#1 (d=0.390)

@@ -1,5 +1,32 @@
+"""
+improved_digit_cnn.py  (CPSC 254 - Assignment 5, Part 1a)
+
+Improved MNIST CNN. Changes relative to the baseline digit_cnn.py:
+
+  Architecture
+    baseline : conv(1->10, 5x5) -> relu -> maxpool -> fc(1440->128) -> fc(128->10)
+    improved : three conv blocks, each conv(3x3, padding=1) -> BatchNorm -> ReLU -> maxpool
+                 block1  1 -> 32  channels   28x28 -> 14x14
+                 block2 32 -> 64  channels   14x14 ->  7x7
+                 block3 64 -> 128 channels    7x7  ->  3x3
+               fc(128*3*3 -> 128) -> ReLU -> Dropout(0.3) -> fc(128 -> 10)
+
+  Training
+    baseline : SGD(lr=0.01, momentum=0.9), Normalize(0.5, 0.5), no augmentation
+    improved : Adam(lr=1e-3, weight_decay=1e-4) + cosine learning-rate decay,
+               MNIST mean/std normalization (0.1307, 0.3081),
+               light data augmentation (random rotation/shift/scale) on the training set only,
+               the best-scoring epoch is kept and saved.
+
+Usage:
+    python improved_digit_cnn.py                     # 15 epochs, saves improved_digit_cnn.pth
+    python improved_digit_cnn.py --epochs 5 --no-augment --save ablation.pth
+"""
+
 import argparse
 import random
+import time
+
 import numpy as np
 import torch
 import torch.nn as nn
@@ -8,10 +35,12 @@ import torch.nn.functional as F
 from torchvision import datasets, transforms
 from torch.utils.data import DataLoader
 
+MNIST_MEAN, MNIST_STD = 0.1307, 0.3081
+
+
 class CNN(nn.Module):
     """
-    Simple CNN for MNIST-like (1x28x28) input.
-    Architecture (students may improve):
+    CNN for MNIST-like (1x28x28) input.
       - conv1 -> bn -> relu -> pool
       - conv2 -> bn -> relu -> pool
       - conv3 -> bn -> relu -> pool
@@ -19,34 +48,28 @@ class CNN(nn.Module):
       - log_softmax output
     """
     def __init__(self):
-        """
-        Construct layers used by the network.
-        Students can modify channels, kernel sizes, dropout, etc.
-        """
         super().__init__()
-        # TODO: Students may modify architecture for better performance
-        self.conv1 = nn.Conv2d(1, 16, 5, padding=2)   # fewer output channels, larger kernel
-        self.bn1 = nn.BatchNorm2d(16)
-        self.conv2 = nn.Conv2d(16, 32, 5, padding=2)
-        self.bn2 = nn.BatchNorm2d(32)
+        self.conv1 = nn.Conv2d(1, 32, 3, padding=1)
+        self.bn1 = nn.BatchNorm2d(32)
+        self.conv2 = nn.Conv2d(32, 64, 3, padding=1)
+        self.bn2 = nn.BatchNorm2d(64)
+        self.conv3 = nn.Conv2d(64, 128, 3, padding=1)
+        self.bn3 = nn.BatchNorm2d(128)
         self.pool = nn.MaxPool2d(2, 2)
         self.dropout = nn.Dropout(0.3)
-        self.fc1 = nn.Linear(32 * 7 * 7, 64)
-        self.fc2 = nn.Linear(64, 10)
+        self.fc1 = nn.Linear(128 * 3 * 3, 128)
+        self.fc2 = nn.Linear(128, 10)
 
     def forward(self, x):
         """
-        Forward pass through the network.
-
         Args:
             x (torch.Tensor): input tensor shape (B,1,28,28)
-
         Returns:
             torch.Tensor: log-probabilities shape (B,10)
         """
-        x = self.pool(F.relu(self.bn1(self.conv1(x))))
-        x = self.pool(F.relu(self.bn2(self.conv2(x))))
-        x = self.pool(F.relu(self.bn3(self.conv3(x))))
+        x = self.pool(F.relu(self.bn1(self.conv1(x))))   # (B, 32, 14, 14)
+        x = self.pool(F.relu(self.bn2(self.conv2(x))))   # (B, 64, 7, 7)
+        x = self.pool(F.relu(self.bn3(self.conv3(x))))   # (B, 128, 3, 3)
         x = x.view(x.size(0), -1)
         x = F.relu(self.fc1(x))
         x = self.dropout(x)
@@ -55,10 +78,7 @@ class CNN(nn.Module):
 
 
 def set_seed(seed=42):
-    """
-    Set RNG seeds for python, numpy and torch to improve reproducibility.
-    Students should call this at the start of training/evaluation.
-    """
+    """Set RNG seeds for python, numpy and torch to improve reproducibility."""
     random.seed(seed)
     np.random.seed(seed)
     torch.manual_seed(seed)
@@ -68,48 +88,39 @@ def set_seed(seed=42):
         torch.backends.cudnn.deterministic = True
 
 
+def get_device():
+    """CUDA GPU (e.g. Colab) -> Apple Silicon GPU (MPS) -> CPU."""
+    if torch.cuda.is_available():
+        return torch.device('cuda')
+    if getattr(torch.backends, "mps", None) is not None and torch.backends.mps.is_available():
+        return torch.device('mps')
+    return torch.device('cpu')
+
+
 def train_one_epoch(model, loader, optimizer, criterion, device):
     """
     Train `model` for a single epoch over `loader`.
 
-    Args:
-        model (nn.Module): model to train
-        loader (DataLoader): training data loader
-        optimizer (torch.optim.Optimizer): optimizer
-        criterion: loss function (e.g., nn.CrossEntropyLoss())
-        device: torch device
-
     Returns:
-        float: epoch average loss
+        float: epoch average loss (per sample)
     """
     model.train()
     running_loss = 0.0
     for imgs, labels in loader:
-        # TODO: Students should implement the training loop:
-        #   - move imgs and labels to device
-        #   - zero optimizer gradients
-        #   - perform forward pass, compute loss
-        #   - backpropagate and step optimizer
-        #   - accumulate running_loss
-        imgs = ???
-        labels = ???
-        optimizer.???
-        logits = ???
-        loss = ???
-        loss.???
-        optimizer.???
-        running_loss += ??? * ???
+        imgs = imgs.to(device)
+        labels = labels.to(device)
+        optimizer.zero_grad()
+        logits = model(imgs)
+        loss = criterion(logits, labels)
+        loss.backward()
+        optimizer.step()
+        running_loss += loss.item() * imgs.size(0)
     return running_loss / max(1, len(loader.dataset))
 
 
 def evaluate(model, loader, device):
     """
     Evaluate model accuracy (fraction correct) on given loader.
-
-    Args:
-        model (nn.Module): model in eval mode
-        loader (DataLoader): dataset to evaluate on
-        device: torch device
 
     Returns:
         float: accuracy in [0.0, 1.0]
@@ -125,59 +136,80 @@ def evaluate(model, loader, device):
             preds = logits.argmax(dim=1)
             correct += (preds == labels).sum().item()
             total += labels.size(0)
-    # Prevent division by zero
     return float(correct / total) if total > 0 else 0.0
 
 
+def build_transforms(augment=True):
+    normalize = transforms.Normalize((MNIST_MEAN,), (MNIST_STD,))
+    test_tf = transforms.Compose([transforms.ToTensor(), normalize])
+    if not augment:
+        return test_tf, test_tf
+    # Small geometric jitter: makes the model less sensitive to how a digit is
+    # positioned/tilted/sized, which also helps on real photos of handwriting (Part 1b).
+    train_tf = transforms.Compose([
+        transforms.RandomAffine(degrees=10, translate=(0.1, 0.1), scale=(0.9, 1.1)),
+        transforms.ToTensor(),
+        normalize,
+    ])
+    return train_tf, test_tf
+
+
 def main(args):
-    """
-    Main entrypoint for training a CNN on MNIST.
-    This skeleton sets up datasets, dataloaders, model, loss and optimizer.
-    The training loop is present but the model saving step is left as a TODO
-    so students implement the persistence behavior themselves.
-    """
-    # Device selection logic — required by unit tests to be present in source.
+    """Train the improved CNN on MNIST and save the best weights to args.save."""
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+    if device.type == 'cpu' and not args.force_cpu:
+        device = get_device()
     print("Using device:", device)
 
     set_seed(args.seed)
 
-    transform = transforms.Compose([
-        transforms.ToTensor(),
-        transforms.Normalize((0.1307,), (0.3081,))
-    ])
+    train_tf, test_tf = build_transforms(augment=not args.no_augment)
+    print(f"Data augmentation: {'off' if args.no_augment else 'on'}")
 
-    # students may adjust num_workers for performance; keep 0 for portability
     num_workers = 0
-    train_ds = datasets.MNIST(root='.', train=True, download=True, transform=transform)
-    test_ds  = datasets.MNIST(root='.', train=False, download=True, transform=transform)
+    train_ds = datasets.MNIST(root='.', train=True, download=True, transform=train_tf)
+    test_ds = datasets.MNIST(root='.', train=False, download=True, transform=test_tf)
 
     train_loader = DataLoader(train_ds, batch_size=args.batch_size, shuffle=True,
                               num_workers=num_workers, pin_memory=False)
-    test_loader  = DataLoader(test_ds,  batch_size=args.batch_size, shuffle=False,
-                              num_workers=num_workers, pin_memory=False)
+    test_loader = DataLoader(test_ds, batch_size=args.batch_size, shuffle=False,
+                             num_workers=num_workers, pin_memory=False)
 
     model = CNN().to(device)
+    n_params = sum(p.numel() for p in model.parameters())
+    print(model)
+    print(f"Trainable parameters: {n_params:,}")
+
     criterion = nn.CrossEntropyLoss()
     optimizer = optim.Adam(model.parameters(), lr=args.lr, weight_decay=1e-4)
+    scheduler = optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=args.epochs)
 
-    best_acc = 0.0
+    best_acc, best_epoch = 0.0, 0
+    t0 = time.time()
     for epoch in range(1, args.epochs + 1):
         loss = train_one_epoch(model, train_loader, optimizer, criterion, device)
         acc = evaluate(model, test_loader, device)
-        print(f"Epoch {epoch:02d}  Train loss: {loss:.4f}  Test Acc: {acc*100:.4f}%")
+        scheduler.step()
+        print(f"Epoch {epoch:02d}  Train loss: {loss:.4f}  Test Acc: {acc*100:.4f}%  "
+              f"lr={scheduler.get_last_lr()[0]:.2e}  ({time.time()-t0:.0f}s)")
         if acc > best_acc:
-            best_acc = acc
-            # TODO: save model here (students implement)
+            best_acc, best_epoch = acc, epoch
+            # save CPU tensors so the file loads anywhere (CPU / CUDA / MPS)
+            state = {k: v.detach().cpu() for k, v in model.state_dict().items()}
+            torch.save(state, args.save)
 
-    print(f"Best Test Accuracy during run: {best_acc*100:.4f}%")
+    print(f"Best Test Accuracy during run: {best_acc*100:.4f}% (epoch {best_epoch}) -> saved to {args.save}")
+    print(f"Total training time: {time.time()-t0:.1f}s")
 
 
 if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description="MNIST training script (clean version)")
-    parser.add_argument('--epochs', type=int, default=10)
-    parser.add_argument('--batch-size', type=int, default=256)
+    parser = argparse.ArgumentParser(description="Improved MNIST CNN training script")
+    parser.add_argument('--epochs', type=int, default=15)
+    parser.add_argument('--batch-size', type=int, default=128)
     parser.add_argument('--lr', type=float, default=1e-3)
     parser.add_argument('--seed', type=int, default=42)
+    parser.add_argument('--no-augment', action='store_true', help='disable training-set augmentation (ablation)')
+    parser.add_argument('--save', type=str, default='improved_digit_cnn.pth')
+    parser.add_argument('--force-cpu', action='store_true')
     args = parser.parse_args()
     main(args)
